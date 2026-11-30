@@ -17,6 +17,12 @@
     "lbl:bbox":"100.51333,14.34667,100.55333,14.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448823276595: \"8db66e01-b858-4dbe-85f9-0a7b52bb50b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1614040,
         "gp:id":1218291,
+        "ovtr:id":"8db66e01-b858-4dbe-85f9-0a7b52bb50b7",
         "qs_pg:id":894731
     },
     "wof:country":"TH",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":890466135,
-    "wof:lastmodified":1566663238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phu Khao Thong",
     "wof:parent_id":85678721,
     "wof:placetype":"locality",

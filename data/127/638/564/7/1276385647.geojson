@@ -26,6 +26,12 @@
     "lbl:bbox":"101.88139,15.07417,101.92139,15.11417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271838636550: \"385adfb9-76b1-4fd0-a371-59e29ffca560\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1615024
+        "gn:id":1615024,
+        "ovtr:id":"385adfb9-76b1-4fd0-a371-59e29ffca560"
     },
     "wof:country":"TH",
     "wof:geomhash":"9228d07d7bcd5077f30d16182681c484",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276385647,
-    "wof:lastmodified":1566659831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Suang",
     "wof:parent_id":1108731607,
     "wof:placetype":"locality",

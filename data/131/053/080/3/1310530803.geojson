@@ -26,6 +26,12 @@
     "lbl:bbox":"100.29658,19.31572,100.33658,19.35572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170475718811: \"76b97336-67fd-43a8-8c00-63807856c3cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1599215
+        "gn:id":1599215,
+        "ovtr:id":"76b97336-67fd-43a8-8c00-63807856c3cb"
     },
     "wof:country":"TH",
     "wof:geomhash":"adda63f59bf67ee4efafccfe9f397dec",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310530803,
-    "wof:lastmodified":1566662041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Phak Hom",
     "wof:parent_id":890466243,
     "wof:placetype":"locality",

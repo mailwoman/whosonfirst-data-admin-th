@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26725,12.95828,102.30725,12.99828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422931974640: \"bd9f513f-8df7-4a09-b463-ad4207272d87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614328
+        "gn:id":1614328,
+        "ovtr:id":"bd9f513f-8df7-4a09-b463-ad4207272d87"
     },
     "wof:country":"TH",
     "wof:geomhash":"b060ad76d505af4088b3e46b4b19ade1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242602571,
-    "wof:lastmodified":1566663666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phang Ngon",
     "wof:parent_id":1108731775,
     "wof:placetype":"locality",

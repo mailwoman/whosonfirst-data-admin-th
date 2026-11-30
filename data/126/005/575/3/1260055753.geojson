@@ -26,6 +26,12 @@
     "lbl:bbox":"101.17578,17.21189,101.21578,17.25189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130124401086: \"e014e30c-0a69-4e95-8189-7629cb139ebd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8039296
+        "gn:id":8039296,
+        "ovtr:id":"e014e30c-0a69-4e95-8189-7629cb139ebd"
     },
     "wof:country":"TH",
     "wof:geomhash":"b2f93e6f14729f67e14e22f5c611b188",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260055753,
-    "wof:lastmodified":1566661669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sala Noi",
     "wof:parent_id":1108802605,
     "wof:placetype":"locality",

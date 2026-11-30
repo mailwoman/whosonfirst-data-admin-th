@@ -26,6 +26,12 @@
     "lbl:bbox":"103.59397,14.60303,103.63397,14.64303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620471004480: \"1d571ac6-e5f9-464c-b934-638f15415bb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8703977
+        "gn:id":8703977,
+        "ovtr:id":"1d571ac6-e5f9-464c-b934-638f15415bb3"
     },
     "wof:country":"TH",
     "wof:geomhash":"008b16d444ca13ebd7e0513c9c82bf1d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243600771,
-    "wof:lastmodified":1566663978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phatthana",
     "wof:parent_id":1108731783,
     "wof:placetype":"locality",

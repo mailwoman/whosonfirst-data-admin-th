@@ -26,6 +26,12 @@
     "lbl:bbox":"103.14086,16.2035,103.18086,16.2435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943112019016: \"3ce6eeaa-d62e-4cd2-9261-2e6a88ce9d78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1602177
+        "gn:id":1602177,
+        "ovtr:id":"3ce6eeaa-d62e-4cd2-9261-2e6a88ce9d78"
     },
     "wof:country":"TH",
     "wof:geomhash":"ccd2c4e85479cee642add23dfa8671e0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260035321,
-    "wof:lastmodified":1566661600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khui Chueak",
     "wof:parent_id":1108731427,
     "wof:placetype":"locality",

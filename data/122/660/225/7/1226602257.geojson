@@ -26,6 +26,12 @@
     "lbl:bbox":"103.32583,16.21567,103.36583,16.25567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854171496434: \"3b766508-5ec2-4cb8-9634-94f4a26631dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8731710
+        "gn:id":8731710,
+        "ovtr:id":"3b766508-5ec2-4cb8-9634-94f4a26631dd"
     },
     "wof:country":"TH",
     "wof:geomhash":"77dae84c50ef7dfe7f4f2da2f53f63a3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226602257,
-    "wof:lastmodified":1566665427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Plueai Nam",
     "wof:parent_id":1108731331,
     "wof:placetype":"locality",

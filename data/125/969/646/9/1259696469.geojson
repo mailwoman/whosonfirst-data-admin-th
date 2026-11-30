@@ -26,6 +26,12 @@
     "lbl:bbox":"98.60847,17.96386,98.64847,18.00386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668404239911: \"9dd406d5-fe75-423f-a423-a2289377be74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1118646
+        "gn:id":1118646,
+        "ovtr:id":"9dd406d5-fe75-423f-a423-a2289377be74"
     },
     "wof:country":"TH",
     "wof:geomhash":"f1fcbb95396ecef1203aa7a34aba0683",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259696469,
-    "wof:lastmodified":1566664924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Bua Kham",
     "wof:parent_id":890466749,
     "wof:placetype":"locality",

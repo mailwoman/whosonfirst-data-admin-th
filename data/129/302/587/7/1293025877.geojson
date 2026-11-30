@@ -26,6 +26,12 @@
     "lbl:bbox":"104.66672,15.48583,104.70672,15.52583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105322096761: \"25a77caf-d203-4ced-bc0d-2de4a7b534b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8319992
+        "gn:id":8319992,
+        "ovtr:id":"25a77caf-d203-4ced-bc0d-2de4a7b534b8"
     },
     "wof:country":"TH",
     "wof:geomhash":"1b58b0fe69c0fadb258b72582616f210",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293025877,
-    "wof:lastmodified":1566658525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tamyae",
     "wof:parent_id":1108731533,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"98.90558,18.62906,98.94558,18.66906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483124765524: \"c95fb522-7bcd-4272-99f4-ea116be454f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1157603
+        "gn:id":1157603,
+        "ovtr:id":"c95fb522-7bcd-4272-99f4-ea116be454f0"
     },
     "wof:country":"TH",
     "wof:geomhash":"8a30fb2c6bc0227e6a08b02d31e85812",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326942841,
-    "wof:lastmodified":1566655174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Han Kaeo",
     "wof:parent_id":1108802611,
     "wof:placetype":"locality",

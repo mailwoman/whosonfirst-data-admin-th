@@ -26,6 +26,12 @@
     "lbl:bbox":"104.50823,17.10134,104.54823,17.14134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368009029866: \"9da433fa-959c-4252-baeb-8d93446277bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1597905
+        "gn:id":1597905,
+        "ovtr:id":"9da433fa-959c-4252-baeb-8d93446277bd"
     },
     "wof:country":"TH",
     "wof:geomhash":"cd09d9d3ffcf34aa6c2bf1ad68472f73",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259905105,
-    "wof:lastmodified":1566664532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tap Tao",
     "wof:parent_id":1108731765,
     "wof:placetype":"locality",

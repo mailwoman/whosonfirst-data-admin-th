@@ -26,6 +26,12 @@
     "lbl:bbox":"101.924,17.78697,101.964,17.82697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235197460584: \"a95ac41e-4551-468e-8891-662c4676da92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620188
+        "gn:id":1620188,
+        "ovtr:id":"a95ac41e-4551-468e-8891-662c4676da92"
     },
     "wof:country":"TH",
     "wof:geomhash":"b31f5adb5b63b3957c50c3c93bd036ad",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209179811,
-    "wof:lastmodified":1566660795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chiang Klom",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

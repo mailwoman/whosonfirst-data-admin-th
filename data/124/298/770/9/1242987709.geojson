@@ -26,6 +26,12 @@
     "lbl:bbox":"99.01806,14.44089,99.05806,14.48089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546842359299: \"28d5cf24-fcb3-4e15-add3-d1f8d04da644\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454912
+        "gn:id":8454912,
+        "ovtr:id":"28d5cf24-fcb3-4e15-add3-d1f8d04da644"
     },
     "wof:country":"TH",
     "wof:geomhash":"bac75ab0fed02f171a3dd1a7fba3f716",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242987709,
-    "wof:lastmodified":1566664132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Plai Dinso",
     "wof:parent_id":890466317,
     "wof:placetype":"locality",

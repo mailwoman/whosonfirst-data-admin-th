@@ -26,6 +26,12 @@
     "lbl:bbox":"99.80297,19.24019,99.84297,19.28019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689330206871: \"0274e4e6-0bc5-479b-b9b9-9f915cff439e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8331977
+        "gn:id":8331977,
+        "ovtr:id":"0274e4e6-0bc5-479b-b9b9-9f915cff439e"
     },
     "wof:country":"TH",
     "wof:geomhash":"6b8b94ec6cd7e8a4ff41195f8a8d75a3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276245543,
-    "wof:lastmodified":1566659598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Rong Chang",
     "wof:parent_id":890467463,
     "wof:placetype":"locality",

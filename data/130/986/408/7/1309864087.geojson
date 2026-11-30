@@ -26,6 +26,12 @@
     "lbl:bbox":"102.40892,16.52883,102.44892,16.56883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446413093328: \"f43d1463-8dbe-4b03-9e28-06622dafce47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9001223
+        "gn:id":9001223,
+        "ovtr:id":"f43d1463-8dbe-4b03-9e28-06622dafce47"
     },
     "wof:country":"TH",
     "wof:geomhash":"293c3841ba388ea2a83e3b5b43532a40",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309864087,
-    "wof:lastmodified":1566663176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phu Mun Bao",
     "wof:parent_id":1108731641,
     "wof:placetype":"locality",

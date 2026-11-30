@@ -26,6 +26,12 @@
     "lbl:bbox":"99.13453,10.63194,99.17453,10.67194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423814912750: \"65d2bb43-e72e-4a28-9a2f-17f8e530cd1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8233413
+        "gn:id":8233413,
+        "ovtr:id":"65d2bb43-e72e-4a28-9a2f-17f8e530cd1f"
     },
     "wof:country":"TH",
     "wof:geomhash":"d2e3a0bffec4750ad082cc9d13ba27bf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293712275,
-    "wof:lastmodified":1566658211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Bin",
     "wof:parent_id":1108731983,
     "wof:placetype":"locality",

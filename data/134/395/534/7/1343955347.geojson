@@ -26,6 +26,12 @@
     "lbl:bbox":"98.50775,17.01267,98.54775,17.05267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178523324323: \"e535befe-9936-4da1-9432-b3ea09a3bebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8163941
+        "gn:id":8163941,
+        "ovtr:id":"e535befe-9936-4da1-9432-b3ea09a3bebc"
     },
     "wof:country":"TH",
     "wof:geomhash":"e146ba2dab86785b23a6ff527a1ced1c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343955347,
-    "wof:lastmodified":1566657106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mongwa",
     "wof:parent_id":1108731505,
     "wof:placetype":"locality",

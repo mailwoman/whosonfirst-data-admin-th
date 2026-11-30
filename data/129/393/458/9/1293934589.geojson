@@ -26,6 +26,12 @@
     "lbl:bbox":"101.90311,14.92939,101.94311,14.96939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847279832740: \"3151fadd-8a52-442b-b1bb-846e123fdfef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613948
+        "gn:id":1613948,
+        "ovtr:id":"3151fadd-8a52-442b-b1bb-846e123fdfef"
     },
     "wof:country":"TH",
     "wof:geomhash":"c0e3ab288841b9512ddc96cf50311928",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293934589,
-    "wof:lastmodified":1566658467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pong Daeng",
     "wof:parent_id":1108731353,
     "wof:placetype":"locality",

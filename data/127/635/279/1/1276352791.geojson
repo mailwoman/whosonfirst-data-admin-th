@@ -26,6 +26,12 @@
     "lbl:bbox":"101.11931,5.76272,101.15931,5.80272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297534048977: \"fb352039-53e6-4627-bd07-573efcf93480\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6975435
+        "gn:id":6975435,
+        "ovtr:id":"fb352039-53e6-4627-bd07-573efcf93480"
     },
     "wof:country":"TH",
     "wof:geomhash":"1bf19cc6e446d1dcfcd4a4b1a4b4e203",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276352791,
-    "wof:lastmodified":1566659235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ya-Rom",
     "wof:parent_id":1108731185,
     "wof:placetype":"locality",

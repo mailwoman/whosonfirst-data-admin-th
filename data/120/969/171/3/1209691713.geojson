@@ -26,6 +26,12 @@
     "lbl:bbox":"101.84058,16.85375,101.88058,16.89375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008958300703: \"975e772e-e06e-4ab6-af9d-11c72e1dc818\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8039515
+        "gn:id":8039515,
+        "ovtr:id":"975e772e-e06e-4ab6-af9d-11c72e1dc818"
     },
     "wof:country":"TH",
     "wof:geomhash":"e7f54e268b4873323d9ed351a215423b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209691713,
-    "wof:lastmodified":1566660552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong I Loeng",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

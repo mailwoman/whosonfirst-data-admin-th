@@ -26,6 +26,12 @@
     "lbl:bbox":"100.07367,17.79992,100.11367,17.83992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358843156826: \"33d6bb3c-4219-406c-9e8b-dd1d41028f52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8136719
+        "gn:id":8136719,
+        "ovtr:id":"33d6bb3c-4219-406c-9e8b-dd1d41028f52"
     },
     "wof:country":"TH",
     "wof:geomhash":"70569511e01bda3f3a47bab5463158cd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326508495,
-    "wof:lastmodified":1566655326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Pu Thon",
     "wof:parent_id":890466775,
     "wof:placetype":"locality",

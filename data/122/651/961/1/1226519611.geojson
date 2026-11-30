@@ -26,6 +26,12 @@
     "lbl:bbox":"99.43614,16.39414,99.47614,16.43414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835420230695: \"f53c5bf2-1c0c-4ac9-84d8-ca352c159cd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8541191
+        "gn:id":8541191,
+        "ovtr:id":"f53c5bf2-1c0c-4ac9-84d8-ca352c159cd7"
     },
     "wof:country":"TH",
     "wof:geomhash":"48602e9c3556d35c1ba8e68578bfc2f2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226519611,
-    "wof:lastmodified":1566665385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Yang Liang",
     "wof:parent_id":890466023,
     "wof:placetype":"locality",

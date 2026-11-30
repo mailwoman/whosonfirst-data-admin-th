@@ -26,6 +26,12 @@
     "lbl:bbox":"103.15614,18.11172,103.19614,18.15172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223055791554: \"16b8b3fc-fa68-4665-a996-034483dee5ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8535263
+        "gn:id":8535263,
+        "ovtr:id":"16b8b3fc-fa68-4665-a996-034483dee5ed"
     },
     "wof:country":"TH",
     "wof:geomhash":"952b54a2dc0c73661433cb2cbe343caf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310081689,
-    "wof:lastmodified":1566662137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Samran",
     "wof:parent_id":890465905,
     "wof:placetype":"locality",

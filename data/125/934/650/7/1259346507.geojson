@@ -26,6 +26,12 @@
     "lbl:bbox":"100.44017,15.10614,100.48017,15.14614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735720969650: \"122a96aa-6a83-45cb-bc62-aa425b5908c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620228
+        "gn:id":1620228,
+        "ovtr:id":"122a96aa-6a83-45cb-bc62-aa425b5908c7"
     },
     "wof:country":"TH",
     "wof:geomhash":"c5f1315645a4d7bdd38ed25a1e66ff60",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259346507,
-    "wof:lastmodified":1566664941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chan Sen",
     "wof:parent_id":890465891,
     "wof:placetype":"locality",

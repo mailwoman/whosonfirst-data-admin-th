@@ -26,6 +26,12 @@
     "lbl:bbox":"100.93142,12.78336,100.97142,12.82336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965145913606: \"01803b3e-a74d-4769-a861-59c44898bfc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616703
+        "gn:id":1616703,
+        "ovtr:id":"01803b3e-a74d-4769-a861-59c44898bfc6"
     },
     "wof:country":"TH",
     "wof:geomhash":"4e92c1948454fefb07c62e050cc734c4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327350625,
-    "wof:lastmodified":1566655589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Map Fakthong",
     "wof:parent_id":890466015,
     "wof:placetype":"locality",

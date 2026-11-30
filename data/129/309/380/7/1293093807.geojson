@@ -26,6 +26,12 @@
     "lbl:bbox":"99.07003,18.55856,99.11003,18.59856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444732951884: \"bdc9ae0d-e310-4436-a012-7d2f4cb0d830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8218540
+        "gn:id":8218540,
+        "ovtr:id":"bdc9ae0d-e310-4436-a012-7d2f4cb0d830"
     },
     "wof:country":"TH",
     "wof:geomhash":"82540c88fac6d8b437cac253ba323882",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293093807,
-    "wof:lastmodified":1566657747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Salaeng",
     "wof:parent_id":890466981,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:bbox":"101.08,13.44667,101.12,13.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651554530445: \"28bd7465-232a-4fb9-8ff6-fccb27b23c0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:concordances":{
         "gn:id":1614307,
         "gp:id":1217700,
+        "ovtr:id":"28bd7465-232a-4fb9-8ff6-fccb27b23c0a",
         "qs_pg:id":1070635,
         "wk:page":"Wang Thong District"
     },
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":890466805,
-    "wof:lastmodified":1566663261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phan Thong Luang",
     "wof:parent_id":85678795,
     "wof:placetype":"locality",

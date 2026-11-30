@@ -26,6 +26,12 @@
     "lbl:bbox":"100.26769,15.80681,100.30769,15.84681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712963341988: \"766bb456-d2dd-4c08-9ae4-7bc2b6963f37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8343909
+        "gn:id":8343909,
+        "ovtr:id":"766bb456-d2dd-4c08-9ae4-7bc2b6963f37"
     },
     "wof:country":"TH",
     "wof:geomhash":"92f9db0d3c8f4b2090d619195bf9be2a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326493905,
-    "wof:lastmodified":1566655675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Sam Phlueng",
     "wof:parent_id":1108731263,
     "wof:placetype":"locality",

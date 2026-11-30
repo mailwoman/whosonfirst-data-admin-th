@@ -26,6 +26,12 @@
     "lbl:bbox":"100.799,6.90169,100.839,6.94169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693519123642: \"9e5bfa78-aad7-4188-b659-6dad0672e645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7095719
+        "gn:id":7095719,
+        "ovtr:id":"9e5bfa78-aad7-4188-b659-6dad0672e645"
     },
     "wof:country":"TH",
     "wof:geomhash":"8ae9336124058ffe7de8cf1a26997c3f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293025805,
-    "wof:lastmodified":1566658525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Muang Tham",
     "wof:parent_id":1108732017,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"98.46681,17.60736,98.50681,17.64736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038270263664: \"0d697f3b-ecdd-4ecc-9e5a-8a7684a5ef0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1116989
+        "gn:id":1116989,
+        "ovtr:id":"0d697f3b-ecdd-4ecc-9e5a-8a7684a5ef0b"
     },
     "wof:country":"TH",
     "wof:geomhash":"7684fd889b4b799653b42e338357a953",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243462217,
-    "wof:lastmodified":1566663730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Khrai",
     "wof:parent_id":890465947,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.06294,9.67056,99.10294,9.71056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229550642877: \"6e522088-2887-4064-8765-0121ce2bda2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8324573
+        "gn:id":8324573,
+        "ovtr:id":"6e522088-2887-4064-8765-0121ce2bda2f"
     },
     "wof:country":"TH",
     "wof:geomhash":"f058a8e9e119e11131b2eb661523f750",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277091065,
-    "wof:lastmodified":1566658853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khuan Sung",
     "wof:parent_id":1108731973,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.56178,14.95547,103.60178,14.99547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637982148634: \"17f5ae59-1c2d-426c-a2bd-43065525866c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8702886
+        "gn:id":8702886,
+        "ovtr:id":"17f5ae59-1c2d-426c-a2bd-43065525866c"
     },
     "wof:country":"TH",
     "wof:geomhash":"d3b57c3cdd9b76a5348272290ea52830",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326991061,
-    "wof:lastmodified":1566655895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Rae",
     "wof:parent_id":890466955,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.03594,18.58931,99.07594,18.62931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945631108693: \"567443ce-aa92-4ddd-869f-66b8f3ed028f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8218522
+        "gn:id":8218522,
+        "ovtr:id":"567443ce-aa92-4ddd-869f-66b8f3ed028f"
     },
     "wof:country":"TH",
     "wof:geomhash":"3c343d09e0a2b320b6bd72b2c590e612",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276978213,
-    "wof:lastmodified":1566659750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hong Ko Muang",
     "wof:parent_id":890466981,
     "wof:placetype":"locality",

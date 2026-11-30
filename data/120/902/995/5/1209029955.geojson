@@ -26,6 +26,12 @@
     "lbl:bbox":"104.44495,15.78892,104.48495,15.82892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176953090005: \"f7a113dd-4818-48b0-8620-1b4cb5d3af0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616247
+        "gn:id":1616247,
+        "ovtr:id":"f7a113dd-4818-48b0-8620-1b4cb5d3af0b"
     },
     "wof:country":"TH",
     "wof:geomhash":"f463cb9827d4a12575e54e9bc9ff652f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209029955,
-    "wof:lastmodified":1566660586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nam Plik",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

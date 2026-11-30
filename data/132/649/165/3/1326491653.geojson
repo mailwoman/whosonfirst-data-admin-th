@@ -26,6 +26,12 @@
     "lbl:bbox":"102.84278,14.99233,102.88278,15.03233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427313214313: \"b8d9f4f4-d7bf-45a9-87f4-2f37b44dabd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616810
+        "gn:id":1616810,
+        "ovtr:id":"b8d9f4f4-d7bf-45a9-87f4-2f37b44dabd0"
     },
     "wof:country":"TH",
     "wof:geomhash":"5b8256474993ea3d3f7c8b35ad3ff780",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326491653,
-    "wof:lastmodified":1566655684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Noi Bu Ta Wong",
     "wof:parent_id":1108731457,
     "wof:placetype":"locality",

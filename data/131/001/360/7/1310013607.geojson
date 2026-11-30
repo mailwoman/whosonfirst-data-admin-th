@@ -26,6 +26,12 @@
     "lbl:bbox":"98.8805,18.54772,98.9205,18.58772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226812166194: \"4349563e-8a0c-4d8f-88a6-c53ae7d1cb7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7790889
+        "gn:id":7790889,
+        "ovtr:id":"4349563e-8a0c-4d8f-88a6-c53ae7d1cb7d"
     },
     "wof:country":"TH",
     "wof:geomhash":"c9c4bb2084b940c41062090f279f8525",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310013607,
-    "wof:lastmodified":1566662156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Muang Phi Nong",
     "wof:parent_id":890467097,
     "wof:placetype":"locality",

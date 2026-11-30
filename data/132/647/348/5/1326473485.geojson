@@ -27,6 +27,12 @@
     "lbl:bbox":"100.66333,14.39667,100.70333,14.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057854809559: \"5422b874-7e94-4836-bc46-053c9c619b14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1618717
+        "gn:id":1618717,
+        "ovtr:id":"5422b874-7e94-4836-bc46-053c9c619b14"
     },
     "wof:country":"TH",
     "wof:geomhash":"21b802b9777196bd7b52e121ccb861bf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326473485,
-    "wof:lastmodified":1566655729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kachiu",
     "wof:parent_id":1108731693,
     "wof:placetype":"locality",

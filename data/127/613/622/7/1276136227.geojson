@@ -26,6 +26,12 @@
     "lbl:bbox":"99.98623,12.15573,100.02623,12.19573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339128263304: \"3bc9b7e5-b0ed-485b-a6ae-4dcb98efe066\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156892
+        "gn:id":1156892,
+        "ovtr:id":"3bc9b7e5-b0ed-485b-a6ae-4dcb98efe066"
     },
     "wof:country":"TH",
     "wof:geomhash":"1a842f6f581cfbdf58d1d65d888a0def",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276136227,
-    "wof:lastmodified":1566659449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khung Tanot",
     "wof:parent_id":1108802639,
     "wof:placetype":"locality",

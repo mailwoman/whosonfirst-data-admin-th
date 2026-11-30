@@ -26,6 +26,12 @@
     "lbl:bbox":"100.1705,17.16853,100.2105,17.20853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952964037871: \"4e11fe49-c891-482a-aadc-76b259b44c4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612303
+        "gn:id":1612303,
+        "ovtr:id":"4e11fe49-c891-482a-aadc-76b259b44c4f"
     },
     "wof:country":"TH",
     "wof:geomhash":"66214e021f2ec4aa528cab0cf4d3ed7c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326516991,
-    "wof:lastmodified":1566655133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thong Phlong",
     "wof:parent_id":890465911,
     "wof:placetype":"locality",

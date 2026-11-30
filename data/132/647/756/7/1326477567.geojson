@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9862,14.35383,103.0262,14.39383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467278666018: \"aff936ff-44e5-4027-9f7a-0f6f307abf13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1600171
+        "gn:id":1600171,
+        "ovtr:id":"aff936ff-44e5-4027-9f7a-0f6f307abf13"
     },
     "wof:country":"TH",
     "wof:geomhash":"06fba32a6dfe51d9ab53aa3236c15fc0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326477567,
-    "wof:lastmodified":1566655732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Mai Ngam Song",
     "wof:parent_id":1108802569,
     "wof:placetype":"locality",

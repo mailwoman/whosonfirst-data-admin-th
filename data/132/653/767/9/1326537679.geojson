@@ -26,6 +26,12 @@
     "lbl:bbox":"98.80808,19.09031,98.84808,19.13031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032733805239: \"a0bd1541-b404-483c-afc9-69c1c180b2c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155351
+        "gn:id":1155351,
+        "ovtr:id":"a0bd1541-b404-483c-afc9-69c1c180b2c9"
     },
     "wof:country":"TH",
     "wof:geomhash":"e81cc7c6fcb468191fa92827ed1edec8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326537679,
-    "wof:lastmodified":1566656050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Muang",
     "wof:parent_id":1108802653,
     "wof:placetype":"locality",

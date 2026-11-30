@@ -26,6 +26,12 @@
     "lbl:bbox":"103.05903,16.80239,103.09903,16.84239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195674288577: \"9ba52dd9-e517-4592-a009-817cb5aba8e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1598385
+        "gn:id":1598385,
+        "ovtr:id":"9ba52dd9-e517-4592-a009-817cb5aba8e7"
     },
     "wof:country":"TH",
     "wof:geomhash":"0d594af46ea634187a1387922bccc132",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242633649,
-    "wof:lastmodified":1566664205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nam Sam Wang",
     "wof:parent_id":1108731431,
     "wof:placetype":"locality",

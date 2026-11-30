@@ -26,6 +26,12 @@
     "lbl:bbox":"102.61858,16.38225,102.65858,16.42225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872038134011: \"e57a8e6c-b5b3-4fd5-8a28-1db5dc088e9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1618614
+        "gn:id":1618614,
+        "ovtr:id":"e57a8e6c-b5b3-4fd5-8a28-1db5dc088e9c"
     },
     "wof:country":"TH",
     "wof:geomhash":"730cc50e2d3385f7fa4dfda4ccb7e441",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276935257,
-    "wof:lastmodified":1566659207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kaphi",
     "wof:parent_id":1108731111,
     "wof:placetype":"locality",

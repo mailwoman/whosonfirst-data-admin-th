@@ -26,6 +26,12 @@
     "lbl:bbox":"102.56536,15.43494,102.60536,15.47494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166922760327: \"79875ed6-d16f-403c-a93b-dab6b9366416\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613470
+        "gn:id":1613470,
+        "ovtr:id":"79875ed6-d16f-403c-a93b-dab6b9366416"
     },
     "wof:country":"TH",
     "wof:geomhash":"e29950ab2b61e5d8b2cf1d362f6ebaeb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276281881,
-    "wof:lastmodified":1566658941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sam Phaniang",
     "wof:parent_id":1108802695,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.18261,18.55475,100.22261,18.59475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216565083836: \"f4e7dc5d-c098-4632-80ff-b20edce6c19e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1617721
+        "gn:id":1617721,
+        "ovtr:id":"f4e7dc5d-c098-4632-80ff-b20edce6c19e"
     },
     "wof:country":"TH",
     "wof:geomhash":"7076ce6c6f83d378e1db7739d2009b1a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243087723,
-    "wof:lastmodified":1566663441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khuang Chomphu",
     "wof:parent_id":890466229,
     "wof:placetype":"locality",

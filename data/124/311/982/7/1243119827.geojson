@@ -26,6 +26,12 @@
     "lbl:bbox":"101.87564,15.92947,101.91564,15.96947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056876525129: \"198c0c98-2bc9-4c53-89c6-4822e307002f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8371366
+        "gn:id":8371366,
+        "ovtr:id":"198c0c98-2bc9-4c53-89c6-4822e307002f"
     },
     "wof:country":"TH",
     "wof:geomhash":"3ead8572e037aa2d0587dea28c9e7380",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243119827,
-    "wof:lastmodified":1566664275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chi Long Nuea",
     "wof:parent_id":890466029,
     "wof:placetype":"locality",

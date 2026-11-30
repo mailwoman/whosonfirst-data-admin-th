@@ -26,6 +26,12 @@
     "lbl:bbox":"99.82408,16.87561,99.86408,16.91561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759319430392: \"e7b34149-b1b0-49a5-9ffe-75f13bb6fc0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8413850
+        "gn:id":8413850,
+        "ovtr:id":"e7b34149-b1b0-49a5-9ffe-75f13bb6fc0d"
     },
     "wof:country":"TH",
     "wof:geomhash":"45a21ae1ac007a5360b1dedc2085b0a7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293196127,
-    "wof:lastmodified":1566658718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Phayom",
     "wof:parent_id":890466803,
     "wof:placetype":"locality",

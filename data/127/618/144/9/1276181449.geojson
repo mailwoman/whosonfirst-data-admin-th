@@ -26,6 +26,12 @@
     "lbl:bbox":"104.24186,16.36514,104.28186,16.40514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483811331397: \"cc20baaa-06cb-4329-91f2-eb2df2f9cd8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8683500
+        "gn:id":8683500,
+        "ovtr:id":"cc20baaa-06cb-4329-91f2-eb2df2f9cd8f"
     },
     "wof:country":"TH",
     "wof:geomhash":"e616cf8904ae04c4c8467e14a62a353a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276181449,
-    "wof:lastmodified":1566659067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Sombun",
     "wof:parent_id":1108731637,
     "wof:placetype":"locality",

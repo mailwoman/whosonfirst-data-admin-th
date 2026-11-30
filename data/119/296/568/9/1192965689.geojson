@@ -26,6 +26,12 @@
     "lbl:bbox":"102.58492,15.51644,102.62492,15.55644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727201625440: \"b29c292a-44c2-403c-86d0-565a889e3db0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9109286
+        "gn:id":9109286,
+        "ovtr:id":"b29c292a-44c2-403c-86d0-565a889e3db0"
     },
     "wof:country":"TH",
     "wof:geomhash":"6de7cbd3a444866e73b1a858cb4a2e2e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1192965689,
-    "wof:lastmodified":1566661158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Wa",
     "wof:parent_id":1108731197,
     "wof:placetype":"locality",

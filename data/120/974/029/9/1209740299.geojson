@@ -26,6 +26,12 @@
     "lbl:bbox":"100.925,13.50833,100.965,13.54833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820532496594: \"e091efe8-a4d8-4a1c-aca4-355936d48bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1618371
+        "gn:id":1618371,
+        "ovtr:id":"e091efe8-a4d8-4a1c-aca4-355936d48bfe"
     },
     "wof:country":"TH",
     "wof:geomhash":"80c1eba9e5266ae44e210cb23458dcec",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209740299,
-    "wof:lastmodified":1566660733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bang Kluea",
     "wof:parent_id":1108802587,
     "wof:placetype":"locality",

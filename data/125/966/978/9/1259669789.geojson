@@ -26,6 +26,12 @@
     "lbl:bbox":"100.19261,16.50772,100.23261,16.54772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647276343855: \"a38ea1ff-b1b1-4aaa-bc6f-03ce909b5eb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612002
+        "gn:id":1612002,
+        "ovtr:id":"a38ea1ff-b1b1-4aaa-bc6f-03ce909b5eb0"
     },
     "wof:country":"TH",
     "wof:geomhash":"6a135dd5b754452f1dea3842c8b6bf1a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259669789,
-    "wof:lastmodified":1566664820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Daeng",
     "wof:parent_id":1108731831,
     "wof:placetype":"locality",

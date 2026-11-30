@@ -26,6 +26,12 @@
     "lbl:bbox":"104.0345,15.08808,104.0745,15.12808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489927262840: \"ac2aa194-0280-4b1e-b96b-47a3be4a5b3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7878094
+        "gn:id":7878094,
+        "ovtr:id":"ac2aa194-0280-4b1e-b96b-47a3be4a5b3d"
     },
     "wof:country":"TH",
     "wof:geomhash":"57291436f3d7d6d31684ad7d0d1bb43f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226005237,
-    "wof:lastmodified":1566666136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khayung",
     "wof:parent_id":1108731297,
     "wof:placetype":"locality",

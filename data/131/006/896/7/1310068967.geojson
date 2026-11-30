@@ -26,6 +26,12 @@
     "lbl:bbox":"103.36293,17.91191,103.40293,17.95191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955791850752: \"4ffe63ba-cfcd-49d9-bbdc-65d6ddd00a3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1602902
+        "gn:id":1602902,
+        "ovtr:id":"4ffe63ba-cfcd-49d9-bbdc-65d6ddd00a3c"
     },
     "wof:country":"TH",
     "wof:geomhash":"73e4b5e46e4973cb13e04309acc9d507",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310068967,
-    "wof:lastmodified":1566662169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kham Si",
     "wof:parent_id":890465905,
     "wof:placetype":"locality",

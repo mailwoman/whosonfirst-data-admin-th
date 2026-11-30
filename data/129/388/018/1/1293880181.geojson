@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41761,18.32903,100.45761,18.36903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136514252129: \"6175f61a-c124-44f9-93d1-20a2ab02c7e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616891
+        "gn:id":1616891,
+        "ovtr:id":"6175f61a-c124-44f9-93d1-20a2ab02c7e0"
     },
     "wof:country":"TH",
     "wof:geomhash":"6c73a44985024fc997d3527cb3440ccc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293880181,
-    "wof:lastmodified":1566658806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Pueng",
     "wof:parent_id":1108731817,
     "wof:placetype":"locality",

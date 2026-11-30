@@ -26,6 +26,12 @@
     "lbl:bbox":"103.46681,16.34683,103.50681,16.38683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521731750227: \"2f2a9407-5a67-4d7e-a82e-052cf804396d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8652277
+        "gn:id":8652277,
+        "ovtr:id":"2f2a9407-5a67-4d7e-a82e-052cf804396d"
     },
     "wof:country":"TH",
     "wof:geomhash":"eab85fcd5c339b17b11f45cb19e193ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259541493,
-    "wof:lastmodified":1566664430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chai Si",
     "wof:parent_id":1108732085,
     "wof:placetype":"locality",

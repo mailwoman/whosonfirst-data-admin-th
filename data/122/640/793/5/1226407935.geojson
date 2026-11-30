@@ -26,6 +26,12 @@
     "lbl:bbox":"101.88498,17.711,101.92498,17.751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134066465149: \"a12a23fb-ce33-4e14-be3b-4033a62e428b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7682901
+        "gn:id":7682901,
+        "ovtr:id":"a12a23fb-ce33-4e14-be3b-4033a62e428b"
     },
     "wof:country":"TH",
     "wof:geomhash":"131ec46a460a96989a9a202ea76558b7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226407935,
-    "wof:lastmodified":1566665862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chom Noi",
     "wof:parent_id":1108731669,
     "wof:placetype":"locality",

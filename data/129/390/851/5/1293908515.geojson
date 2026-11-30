@@ -26,6 +26,12 @@
     "lbl:bbox":"99.90158,14.72117,99.94158,14.76117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275560349676: \"da9f48b3-b384-4edc-bd90-a73b73f62c4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8666189
+        "gn:id":8666189,
+        "ovtr:id":"da9f48b3-b384-4edc-bd90-a73b73f62c4f"
     },
     "wof:country":"TH",
     "wof:geomhash":"a096eda890dc56cddf45ef2fa5c8a3de",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293908515,
-    "wof:lastmodified":1566657952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Map Phayom",
     "wof:parent_id":1108731653,
     "wof:placetype":"locality",

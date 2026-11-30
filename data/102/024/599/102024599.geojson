@@ -15,6 +15,13 @@
     "lbl:longitude":101.367474,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1604771: \"Yaring\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1604771"
+        }
+    ],
     "mps:latitude":6.864311,
     "mps:longitude":101.367474,
     "mz:hierarchy_label":1,
@@ -100,7 +107,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"07cf98de-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":1905151,
+        "gn:id":1604771,
         "gp:id":1226236,
         "qs_pg:id":1032041,
         "wd:id":"Q477117"
@@ -125,7 +132,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690868659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaring",
     "wof:parent_id":85678889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"98.53,9.58,98.57,9.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449002900529: \"c7d7df3c-3d30-4318-ade6-21cf75480471\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1117832
+        "gn:id":1117832,
+        "ovtr:id":"c7d7df3c-3d30-4318-ade6-21cf75480471"
     },
     "wof:country":"TH",
     "wof:geomhash":"01a83a24862bffa1ed3e49883b3d21ff",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209431807,
-    "wof:lastmodified":1566660839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Samnak",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

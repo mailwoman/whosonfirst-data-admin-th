@@ -26,6 +26,12 @@
     "lbl:bbox":"102.84663,11.77622,102.88663,11.81622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938288536851: \"4e93381e-2e9d-4c52-ba6b-9beeff19fb84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620198
+        "gn:id":1620198,
+        "ovtr:id":"4e93381e-2e9d-4c52-ba6b-9beeff19fb84"
     },
     "wof:country":"TH",
     "wof:geomhash":"ee7284799a959ce9a1b808265046d48c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209237821,
-    "wof:lastmodified":1566660252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chek Lak",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

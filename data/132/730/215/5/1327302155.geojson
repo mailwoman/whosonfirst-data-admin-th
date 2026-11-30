@@ -26,6 +26,12 @@
     "lbl:bbox":"102.98719,16.09792,103.02719,16.13792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942363811488: \"fa295cfb-56ff-4899-b4dd-b11acb5aa7e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8731428
+        "gn:id":8731428,
+        "ovtr:id":"fa295cfb-56ff-4899-b4dd-b11acb5aa7e0"
     },
     "wof:country":"TH",
     "wof:geomhash":"6dbfb8b326218daee52a889289ee22bf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327302155,
-    "wof:lastmodified":1566654851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Than",
     "wof:parent_id":1108731427,
     "wof:placetype":"locality",

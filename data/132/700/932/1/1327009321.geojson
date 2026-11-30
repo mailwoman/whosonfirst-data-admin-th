@@ -26,6 +26,12 @@
     "lbl:bbox":"100.12697,17.12539,100.16697,17.16539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033460991282: \"959a0f01-619e-4603-b3d5-e120884b3b6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8205181
+        "gn:id":8205181,
+        "ovtr:id":"959a0f01-619e-4603-b3d5-e120884b3b6d"
     },
     "wof:country":"TH",
     "wof:geomhash":"8c58a17c1c9016504b00196a78bcf4a3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327009321,
-    "wof:lastmodified":1566654952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Makluea",
     "wof:parent_id":1108802729,
     "wof:placetype":"locality",

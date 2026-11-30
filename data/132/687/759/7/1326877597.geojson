@@ -26,6 +26,12 @@
     "lbl:bbox":"102.21506,14.94672,102.25506,14.98672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338728998080: \"b5b4c135-3a9e-45d5-8b33-d078decedfa3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620045
+        "gn:id":1620045,
+        "ovtr:id":"b5b4c135-3a9e-45d5-8b33-d078decedfa3"
     },
     "wof:country":"TH",
     "wof:geomhash":"e86249b7348e481f914fbdef9d2cc7e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326877597,
-    "wof:lastmodified":1566655123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dan Kata",
     "wof:parent_id":1108731221,
     "wof:placetype":"locality",

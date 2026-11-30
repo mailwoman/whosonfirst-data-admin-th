@@ -26,6 +26,12 @@
     "lbl:bbox":"102.13889,15.01533,102.17889,15.05533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411852433089: \"d81f6fbb-d4a3-46e7-b0b6-ac463976d8be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620483
+        "gn:id":1620483,
+        "ovtr:id":"d81f6fbb-d4a3-46e7-b0b6-ac463976d8be"
     },
     "wof:country":"TH",
     "wof:geomhash":"54deb121b5dba5c9d1a1c5cddc34db69",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260355859,
-    "wof:lastmodified":1566661641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bu",
     "wof:parent_id":890466785,
     "wof:placetype":"locality",

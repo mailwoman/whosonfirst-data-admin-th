@@ -26,6 +26,12 @@
     "lbl:bbox":"102.70778,16.15514,102.74778,16.19514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140354907395: \"712c57a9-a18d-49e5-89b7-02ab360cae9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1603981
+        "gn:id":1603981,
+        "ovtr:id":"712c57a9-a18d-49e5-89b7-02ab360cae9a"
     },
     "wof:country":"TH",
     "wof:geomhash":"36c85e3069876df9b045eadc32440324",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326588205,
-    "wof:lastmodified":1566655194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dong",
     "wof:parent_id":1108802571,
     "wof:placetype":"locality",

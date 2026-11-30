@@ -26,6 +26,12 @@
     "lbl:bbox":"99.97747,9.43308,100.01747,9.47308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166122458074: \"c5750c80-6322-41ee-9b77-c0c73040a440\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1117309
+        "gn:id":1117309,
+        "ovtr:id":"c5750c80-6322-41ee-9b77-c0c73040a440"
     },
     "wof:country":"TH",
     "wof:geomhash":"10bf7331a0f61bedaf108b7b1a34990c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209644585,
-    "wof:lastmodified":1566660090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Suan Turian",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

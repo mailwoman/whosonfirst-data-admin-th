@@ -26,6 +26,12 @@
     "lbl:bbox":"101.48389,6.3475,101.52389,6.3875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344290443046: \"80ed9635-e4f7-48fe-8949-e03f749f9055\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7463495
+        "gn:id":7463495,
+        "ovtr:id":"80ed9635-e4f7-48fe-8949-e03f749f9055"
     },
     "wof:country":"TH",
     "wof:geomhash":"dbb13d31d43735d5005bc75b34cd445a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310526373,
-    "wof:lastmodified":1566662100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ya Lae Bo",
     "wof:parent_id":890465725,
     "wof:placetype":"locality",

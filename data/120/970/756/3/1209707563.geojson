@@ -26,6 +26,12 @@
     "lbl:bbox":"99.46989,18.19011,99.50989,18.23011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174546106970: \"09dded58-9690-4b7e-8e2d-c8476107fc53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156848
+        "gn:id":1156848,
+        "ovtr:id":"09dded58-9690-4b7e-8e2d-c8476107fc53"
     },
     "wof:country":"TH",
     "wof:geomhash":"02a2384697c2248a9b9e46456c0db3f8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209707563,
-    "wof:lastmodified":1566660185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kluai Luang",
     "wof:parent_id":1108802669,
     "wof:placetype":"locality",

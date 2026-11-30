@@ -26,6 +26,12 @@
     "lbl:bbox":"97.87586,18.49481,97.91586,18.53481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753828276234: \"d4cd0501-9f2c-4d4f-a4d8-d45dc0fbbff3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1463801
+        "gn:id":1463801,
+        "ovtr:id":"d4cd0501-9f2c-4d4f-a4d8-d45dc0fbbff3"
     },
     "wof:country":"TH",
     "wof:geomhash":"c868cd63f6f666dfe6eab9c30734b894",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309715475,
-    "wof:lastmodified":1566662947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Kai Pa",
     "wof:parent_id":1108731495,
     "wof:placetype":"locality",

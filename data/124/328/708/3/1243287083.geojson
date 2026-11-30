@@ -26,6 +26,12 @@
     "lbl:bbox":"98.379,8.17225,98.419,8.21225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126602168097: \"fb848000-a6a6-462a-bc9c-23562749c739\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1154169
+        "gn:id":1154169,
+        "ovtr:id":"fb848000-a6a6-462a-bc9c-23562749c739"
     },
     "wof:country":"TH",
     "wof:geomhash":"277e7b14e0e6f99bcb8766b13210cee8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243287083,
-    "wof:lastmodified":1566664317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ti Te",
     "wof:parent_id":890466905,
     "wof:placetype":"locality",

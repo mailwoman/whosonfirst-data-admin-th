@@ -14,6 +14,12 @@
     "lbl:longitude":103.184774,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027319518586: \"144f53aa-9cc6-48d0-abe9-93ebad10b167\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":14.965169,
     "mps:longitude":103.184774,
     "mz:hierarchy_label":1,
@@ -98,6 +104,7 @@
         "fct:id":"07cecf4e-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":1603291,
         "gp:id":28341166,
+        "ovtr:id":"144f53aa-9cc6-48d0-abe9-93ebad10b167",
         "qs_pg:id":346437,
         "wd:id":"Q475543"
     },
@@ -116,7 +123,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690868665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huai Rat",
     "wof:parent_id":890466883,
     "wof:placetype":"locality",

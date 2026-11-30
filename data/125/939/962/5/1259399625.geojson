@@ -26,6 +26,12 @@
     "lbl:bbox":"99.3,7.54753,99.34,7.58753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461946275612: \"43433a6a-dbef-48bf-a778-50df4c1fa9ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155199
+        "gn:id":1155199,
+        "ovtr:id":"43433a6a-dbef-48bf-a778-50df4c1fa9ff"
     },
     "wof:country":"TH",
     "wof:geomhash":"5034e9a0dc6e269a0eeaa265a405279a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259399625,
-    "wof:lastmodified":1566664483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phru Chut",
     "wof:parent_id":1108731911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.50125,16.00011,101.54125,16.04011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252493291859: \"0450e4a0-d5aa-4c5e-8ce7-260e80a33e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8369713
+        "gn:id":8369713,
+        "ovtr:id":"0450e4a0-d5aa-4c5e-8ce7-260e80a33e34"
     },
     "wof:country":"TH",
     "wof:geomhash":"0e59c73612df0904ac652a73e361e416",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293537201,
-    "wof:lastmodified":1566657825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bamnet Suwan",
     "wof:parent_id":890466301,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,16.46333,100.45333,16.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754447056662: \"4d069d7e-1a1f-462b-bcc0-6280abe754cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1597509
+        "gn:id":1597509,
+        "ovtr:id":"4d069d7e-1a1f-462b-bcc0-6280abe754cb"
     },
     "wof:country":"TH",
     "wof:geomhash":"05c29f09729d38dcd44bdf6893ef0928",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293018817,
-    "wof:lastmodified":1566657860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Samran",
     "wof:parent_id":890466725,
     "wof:placetype":"locality",

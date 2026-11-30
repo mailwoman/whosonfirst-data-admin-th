@@ -26,6 +26,12 @@
     "lbl:bbox":"104.98,15.78,105.02,15.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697996682448: \"ef65d68c-f225-41f6-a7f0-1a0df3c4321f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1609319
+        "gn:id":1609319,
+        "ovtr:id":"ef65d68c-f225-41f6-a7f0-1a0df3c4321f"
     },
     "wof:country":"TH",
     "wof:geomhash":"12bad1af9db46f5c0a471e52017cdda6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226267665,
-    "wof:lastmodified":1566665217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kut Khao Pun",
     "wof:parent_id":1108731449,
     "wof:placetype":"locality",

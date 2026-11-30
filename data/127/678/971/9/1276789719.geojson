@@ -26,6 +26,12 @@
     "lbl:bbox":"99.85278,13.36792,99.89278,13.40792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517617972213: \"5ff0e194-c246-41fd-8e74-d6f1b944574f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8339731
+        "gn:id":8339731,
+        "ovtr:id":"5ff0e194-c246-41fd-8e74-d6f1b944574f"
     },
     "wof:country":"TH",
     "wof:geomhash":"194753bfe8ee507ca0e8ba8e722926a9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276789719,
-    "wof:lastmodified":1566659552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ton Muk",
     "wof:parent_id":890467423,
     "wof:placetype":"locality",

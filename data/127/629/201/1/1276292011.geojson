@@ -26,6 +26,12 @@
     "lbl:bbox":"104.49122,15.08164,104.53122,15.12164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171004161280: \"ab1b7486-c3a2-4aee-939e-2c52bff751b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7879705
+        "gn:id":7879705,
+        "ovtr:id":"ab1b7486-c3a2-4aee-939e-2c52bff751b2"
     },
     "wof:country":"TH",
     "wof:geomhash":"339234e3715f48568d8df8798edd0e5d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276292011,
-    "wof:lastmodified":1566659096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mueat Ae",
     "wof:parent_id":1108731329,
     "wof:placetype":"locality",

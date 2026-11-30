@@ -26,6 +26,12 @@
     "lbl:bbox":"100.56517,19.33256,100.60517,19.37256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056544610007: \"213c6c78-cc92-439e-999b-f4f869827e79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8539372
+        "gn:id":8539372,
+        "ovtr:id":"213c6c78-cc92-439e-999b-f4f869827e79"
     },
     "wof:country":"TH",
     "wof:geomhash":"86fadc35a3088f768b24327d9c767766",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226165767,
-    "wof:lastmodified":1566665333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nam Ko",
     "wof:parent_id":890466413,
     "wof:placetype":"locality",

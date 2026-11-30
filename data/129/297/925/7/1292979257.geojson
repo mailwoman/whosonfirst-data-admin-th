@@ -26,6 +26,12 @@
     "lbl:bbox":"100.25137,17.49399,100.29137,17.53399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606625247135: \"2a186f38-d783-440e-9e00-418b1474ceda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1614684,
+        "ovtr:id":"2a186f38-d783-440e-9e00-418b1474ceda",
         "wk:page":"Pa_Khai"
     },
     "wof:country":"TH",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292979257,
-    "wof:lastmodified":1566658557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Pa Khai",
     "wof:parent_id":1108732019,
     "wof:placetype":"locality",

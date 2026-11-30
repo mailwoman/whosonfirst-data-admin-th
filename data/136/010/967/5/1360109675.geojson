@@ -26,6 +26,12 @@
     "lbl:bbox":"99.78908,6.79797,99.82908,6.83797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463275185827: \"91beefe4-eaf8-4b34-ae8b-529b3992b03d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8065204
+        "gn:id":8065204,
+        "ovtr:id":"91beefe4-eaf8-4b34-ae8b-529b3992b03d"
     },
     "wof:country":"TH",
     "wof:geomhash":"d196e1fb3cd8bef79fdd2533106e1306",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360109675,
-    "wof:lastmodified":1566662802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khok Phayom",
     "wof:parent_id":1108731471,
     "wof:placetype":"locality",

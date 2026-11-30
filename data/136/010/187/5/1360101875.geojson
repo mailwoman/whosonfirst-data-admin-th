@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14956,13.4195,102.18956,13.4595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583598880473: \"19801a15-2ff2-450c-97a4-e6858e0b3c7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8760778
+        "gn:id":8760778,
+        "ovtr:id":"19801a15-2ff2-450c-97a4-e6858e0b3c7e"
     },
     "wof:country":"TH",
     "wof:geomhash":"21de11e4cb9cd6850d21790741227274",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360101875,
-    "wof:lastmodified":1566662794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Samli",
     "wof:parent_id":1108732051,
     "wof:placetype":"locality",

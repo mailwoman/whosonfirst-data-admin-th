@@ -26,6 +26,12 @@
     "lbl:bbox":"103.52947,16.87311,103.56947,16.91311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912006500500: \"2f265a5b-2ac2-4d40-996c-4d0da3d327f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8653543
+        "gn:id":8653543,
+        "ovtr:id":"2f265a5b-2ac2-4d40-996c-4d0da3d327f9"
     },
     "wof:country":"TH",
     "wof:geomhash":"4b7eb16225b62901892218d9b94fcb21",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327491497,
-    "wof:lastmodified":1566655395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Kung Klang",
     "wof:parent_id":1108802615,
     "wof:placetype":"locality",

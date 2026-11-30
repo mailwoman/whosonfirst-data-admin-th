@@ -26,6 +26,12 @@
     "lbl:bbox":"99.444,17.32247,99.484,17.36247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604773672906: \"4a9574f7-7c3a-4501-bd1f-85981e25befc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267667
+        "gn:id":8267667,
+        "ovtr:id":"4a9574f7-7c3a-4501-bd1f-85981e25befc"
     },
     "wof:country":"TH",
     "wof:geomhash":"0200c6524fc67410e0f9e4096f80e3c2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310522955,
-    "wof:lastmodified":1566662091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ho Rop",
     "wof:parent_id":1108802761,
     "wof:placetype":"locality",

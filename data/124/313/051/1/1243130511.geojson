@@ -26,6 +26,12 @@
     "lbl:bbox":"102.67878,16.15753,102.71878,16.19753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569513418154: \"6f84004e-98e5-46d7-af5f-4af253631e9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9003150
+        "gn:id":9003150,
+        "ovtr:id":"6f84004e-98e5-46d7-af5f-4af253631e9e"
     },
     "wof:country":"TH",
     "wof:geomhash":"64c493e2441cbef2cf0b5b302ccee3af",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243130511,
-    "wof:lastmodified":1566663848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khok Samran",
     "wof:parent_id":1108802571,
     "wof:placetype":"locality",

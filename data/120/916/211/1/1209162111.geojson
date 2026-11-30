@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24464,15.98306,102.28464,16.02306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867966602013: \"ec4d49f3-7c68-4f1d-922b-582e6d59e9e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8379574
+        "gn:id":8379574,
+        "ovtr:id":"ec4d49f3-7c68-4f1d-922b-582e6d59e9e4"
     },
     "wof:country":"TH",
     "wof:geomhash":"78518ec5eb9e57a2fd3184db9d2065df",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209162111,
-    "wof:lastmodified":1566660650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sok Mun Nak",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

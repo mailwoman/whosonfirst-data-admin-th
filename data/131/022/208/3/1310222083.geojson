@@ -26,6 +26,12 @@
     "lbl:bbox":"99.51351,6.81058,99.55351,6.85058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217376640139: \"d7623ce5-6e44-43c6-bf45-7a956ab696d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8066710
+        "gn:id":8066710,
+        "ovtr:id":"d7623ce5-6e44-43c6-bf45-7a956ab696d9"
     },
     "wof:country":"TH",
     "wof:geomhash":"b0b2ac9167987ddd2c95921f4ca500e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310222083,
-    "wof:lastmodified":1566661923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ko Bu Lon",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

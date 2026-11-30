@@ -16,6 +16,13 @@
     "lbl:longitude":100.727246,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13494069: \"Khlong Sam Wa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13494069"
+        }
+    ],
     "mps:latitude":13.885071,
     "mps:longitude":100.727246,
     "mz:hierarchy_label":1,
@@ -48,7 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7026826,
+        "gn:id":13494069,
         "gp:id":28341429,
         "qs_pg:id":237062
     },
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":102025839,
-    "wof:lastmodified":1566656479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khlong Sam Wa",
     "wof:parent_id":890466367,
     "wof:placetype":"locality",

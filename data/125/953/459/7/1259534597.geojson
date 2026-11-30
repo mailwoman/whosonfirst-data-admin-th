@@ -26,6 +26,12 @@
     "lbl:bbox":"101.92322,15.00772,101.96322,15.04772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915570203910: \"d0cb56e9-43e9-4a4e-89ae-dfee2cde0955\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612174
+        "gn:id":1612174,
+        "ovtr:id":"d0cb56e9-43e9-4a4e-89ae-dfee2cde0955"
     },
     "wof:country":"TH",
     "wof:geomhash":"fc6c9122450e2472c009f7abef479069",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259534597,
-    "wof:lastmodified":1566664441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bueng O",
     "wof:parent_id":1108731353,
     "wof:placetype":"locality",

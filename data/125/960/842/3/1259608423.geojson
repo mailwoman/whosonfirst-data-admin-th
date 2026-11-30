@@ -26,6 +26,12 @@
     "lbl:bbox":"101.32056,6.76856,101.36056,6.80856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886703707360: \"f9b49638-9d97-42e5-abe5-9a099cfbed6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7881170
+        "gn:id":7881170,
+        "ovtr:id":"f9b49638-9d97-42e5-abe5-9a099cfbed6c"
     },
     "wof:country":"TH",
     "wof:geomhash":"b972f1838870e044e09d438efe3a045a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259608423,
-    "wof:lastmodified":1566664877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ta Lo",
     "wof:parent_id":1108732089,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"98.85886,15.79744,98.89886,15.83744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815208993846: \"4178a95b-522b-451b-b0b2-d4ad93181b22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1117748
+        "gn:id":1117748,
+        "ovtr:id":"4178a95b-522b-451b-b0b2-d4ad93181b22"
     },
     "wof:country":"TH",
     "wof:geomhash":"a52e09611127b4b59163941f2a8fe35d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327223589,
-    "wof:lastmodified":1566655331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Se Pla",
     "wof:parent_id":1108732037,
     "wof:placetype":"locality",

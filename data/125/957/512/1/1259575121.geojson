@@ -26,6 +26,12 @@
     "lbl:bbox":"99.23136,18.04956,99.27136,18.08956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939437389814: \"9506f700-4c33-4b7e-b526-0e6ebe278c1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267316
+        "gn:id":8267316,
+        "ovtr:id":"9506f700-4c33-4b7e-b526-0e6ebe278c1c"
     },
     "wof:country":"TH",
     "wof:geomhash":"7babe9789dd943403e800faddffa99e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259575121,
-    "wof:lastmodified":1566664786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Bon",
     "wof:parent_id":1108731925,
     "wof:placetype":"locality",

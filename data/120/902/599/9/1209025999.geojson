@@ -26,6 +26,12 @@
     "lbl:bbox":"99.02397,17.05361,99.06397,17.09361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407080457180: \"2ef04f0d-0939-4b00-bf6d-058aaceeb479\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330776
+        "gn:id":1330776,
+        "ovtr:id":"2ef04f0d-0939-4b00-bf6d-058aaceeb479"
     },
     "wof:country":"TH",
     "wof:geomhash":"879668c76120aea28d51f570a83c2215",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209025999,
-    "wof:lastmodified":1566660587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Mo Nuea",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.23739,15.72861,103.27739,15.76861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734592576905: \"72dca166-4362-43b7-9652-5a3fa6e2acba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8732037
+        "gn:id":8732037,
+        "ovtr:id":"72dca166-4362-43b7-9652-5a3fa6e2acba"
     },
     "wof:country":"TH",
     "wof:geomhash":"7e300c47c704097059a32df7bf3afdab",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293249883,
-    "wof:lastmodified":1566658146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Prong",
     "wof:parent_id":1108731545,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.46703,18.17656,99.50703,18.21656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739329189148: \"93fba8da-1d40-43a6-986c-ad4dd6a51cf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267872
+        "gn:id":8267872,
+        "ovtr:id":"93fba8da-1d40-43a6-986c-ad4dd6a51cf5"
     },
     "wof:country":"TH",
     "wof:geomhash":"a05e99551609b2de5f22353002123305",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327428861,
-    "wof:lastmodified":1566656196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Prasop Suk",
     "wof:parent_id":1108802669,
     "wof:placetype":"locality",

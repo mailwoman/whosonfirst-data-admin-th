@@ -26,6 +26,12 @@
     "lbl:bbox":"99.82946,19.90715,99.86946,19.94715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555419321341: \"5e1252e6-90f8-4610-b5f9-3d77ba2ef101\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1157769
+        "gn:id":1157769,
+        "ovtr:id":"5e1252e6-90f8-4610-b5f9-3d77ba2ef101"
     },
     "wof:country":"TH",
     "wof:geomhash":"60ce5218edb13199f84c454e576534fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243178985,
-    "wof:lastmodified":1566664354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Fang Min",
     "wof:parent_id":890466017,
     "wof:placetype":"locality",

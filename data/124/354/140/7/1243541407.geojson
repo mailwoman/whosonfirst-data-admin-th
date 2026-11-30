@@ -26,6 +26,12 @@
     "lbl:bbox":"100.2496,16.68224,100.2896,16.72224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971048385331: \"d5cfee7e-cb01-4a1e-ab0e-e02dcf758976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8539172
+        "gn:id":8539172,
+        "ovtr:id":"d5cfee7e-cb01-4a1e-ab0e-e02dcf758976"
     },
     "wof:country":"TH",
     "wof:geomhash":"29725bc0366b913c5bfc5204514d7469",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243541407,
-    "wof:lastmodified":1566663406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mai",
     "wof:parent_id":890466019,
     "wof:placetype":"locality",

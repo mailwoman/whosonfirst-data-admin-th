@@ -26,6 +26,12 @@
     "lbl:bbox":"102.05958,16.53325,102.09958,16.57325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440379080521: \"d2f4c68b-cca9-41ce-8e09-ff83f35650e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9001432
+        "gn:id":9001432,
+        "ovtr:id":"d2f4c68b-cca9-41ce-8e09-ff83f35650e8"
     },
     "wof:country":"TH",
     "wof:geomhash":"c01249b84feddbdc565ef6d29f3ec044",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293057411,
-    "wof:lastmodified":1566658515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kut Khe",
     "wof:parent_id":890467315,
     "wof:placetype":"locality",

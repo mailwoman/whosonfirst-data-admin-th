@@ -26,6 +26,12 @@
     "lbl:bbox":"101.37308,6.44992,101.41308,6.48992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573368331732: \"34424908-1df2-46b3-98f6-edd1d615745e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7013366
+        "gn:id":7013366,
+        "ovtr:id":"34424908-1df2-46b3-98f6-edd1d615745e"
     },
     "wof:country":"TH",
     "wof:geomhash":"7e842b2807c915f29038c071ab0e35d4",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209431893,
-    "wof:lastmodified":1566660843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phong Yue Nue Re",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

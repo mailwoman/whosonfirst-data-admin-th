@@ -26,6 +26,12 @@
     "lbl:bbox":"102.77625,16.50956,102.81625,16.54956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016828556183: \"c787f7f9-499b-485e-b86f-7bd177566e77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9002334
+        "gn:id":9002334,
+        "ovtr:id":"c787f7f9-499b-485e-b86f-7bd177566e77"
     },
     "wof:country":"TH",
     "wof:geomhash":"cdf54ac7df8e10df07a528579f80b403",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276397449,
-    "wof:lastmodified":1566659779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khok Bia",
     "wof:parent_id":890467271,
     "wof:placetype":"locality",

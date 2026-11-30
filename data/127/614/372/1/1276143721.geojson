@@ -26,6 +26,12 @@
     "lbl:bbox":"100.0055,18.72839,100.0455,18.76839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811184324925: \"35c8c2ef-ed8b-461c-ba2a-085f0eeb9cc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8269246
+        "gn:id":8269246,
+        "ovtr:id":"35c8c2ef-ed8b-461c-ba2a-085f0eeb9cc4"
     },
     "wof:country":"TH",
     "wof:geomhash":"81a125d0476310977baf1d3a0c1ac22e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276143721,
-    "wof:lastmodified":1566659435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bo Ho",
     "wof:parent_id":890466263,
     "wof:placetype":"locality",

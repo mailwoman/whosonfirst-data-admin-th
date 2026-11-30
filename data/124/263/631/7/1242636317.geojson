@@ -26,6 +26,12 @@
     "lbl:bbox":"104.11989,17.11142,104.15989,17.15142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992835289245: \"3004970e-a0e1-44ae-aeb6-9e65c77b33ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1600918
+        "gn:id":1600918,
+        "ovtr:id":"3004970e-a0e1-44ae-aeb6-9e65c77b33ea"
     },
     "wof:country":"TH",
     "wof:geomhash":"a8f3d7d1b737c2375aff251bd759450f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242636317,
-    "wof:lastmodified":1566664213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Oi",
     "wof:parent_id":1108802681,
     "wof:placetype":"locality",

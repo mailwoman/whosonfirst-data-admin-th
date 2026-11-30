@@ -26,6 +26,12 @@
     "lbl:bbox":"98.31828,8.10158,98.35828,8.14158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656621129022: \"f1bc4713-8c48-4c60-ab81-ce309d6bb32b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7092160
+        "gn:id":7092160,
+        "ovtr:id":"f1bc4713-8c48-4c60-ab81-ce309d6bb32b"
     },
     "wof:country":"TH",
     "wof:geomhash":"9a716977b2210e344110fccb9d9a05a2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327456963,
-    "wof:lastmodified":1566656219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mak Prok",
     "wof:parent_id":1108802759,
     "wof:placetype":"locality",

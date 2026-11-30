@@ -26,6 +26,12 @@
     "lbl:bbox":"103.20494,14.86636,103.24494,14.90636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743898876252: \"f002ac5c-7481-4385-ac3f-e805319c8ad8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1598124
+        "gn:id":1598124,
+        "ovtr:id":"f002ac5c-7481-4385-ac3f-e805319c8ad8"
     },
     "wof:country":"TH",
     "wof:geomhash":"88c25dab25026f90f8ca208543cdf53c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259927169,
-    "wof:lastmodified":1566664835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Song Chan",
     "wof:parent_id":1108802635,
     "wof:placetype":"locality",

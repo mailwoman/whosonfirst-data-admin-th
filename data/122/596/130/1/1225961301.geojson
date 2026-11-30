@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34867,16.89297,102.38867,16.93297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413566072407: \"b7e3b610-dccd-4a6a-9b72-e3816acc5331\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8459625
+        "gn:id":8459625,
+        "ovtr:id":"b7e3b610-dccd-4a6a-9b72-e3816acc5331"
     },
     "wof:country":"TH",
     "wof:geomhash":"85e4639d3609e35e767959264628ce70",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225961301,
-    "wof:lastmodified":1566665720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Bua Tai",
     "wof:parent_id":1108731877,
     "wof:placetype":"locality",

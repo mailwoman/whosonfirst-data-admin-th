@@ -26,6 +26,12 @@
     "lbl:bbox":"98.41714,8.16145,98.45714,8.20145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534581867745: \"a17ca9ad-61b2-407d-99e9-0bb8ad397354\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1157086
+        "gn:id":1157086,
+        "ovtr:id":"a17ca9ad-61b2-407d-99e9-0bb8ad397354"
     },
     "wof:country":"TH",
     "wof:geomhash":"bbc886cc3971fd4f3426c39fd1f43a0f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276780613,
-    "wof:lastmodified":1566659563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Khian",
     "wof:parent_id":890466905,
     "wof:placetype":"locality",

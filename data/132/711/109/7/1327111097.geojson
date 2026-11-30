@@ -26,6 +26,12 @@
     "lbl:bbox":"100.02989,16.73819,100.06989,16.77819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478865356127: \"2a4a1388-5c52-47fc-a2e6-d559ad4e40a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8205686
+        "gn:id":8205686,
+        "ovtr:id":"2a4a1388-5c52-47fc-a2e6-d559ad4e40a1"
     },
     "wof:country":"TH",
     "wof:geomhash":"4538de14d753b840c6f622b561809416",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327111097,
-    "wof:lastmodified":1566656224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Yang Khwaen U",
     "wof:parent_id":890465827,
     "wof:placetype":"locality",

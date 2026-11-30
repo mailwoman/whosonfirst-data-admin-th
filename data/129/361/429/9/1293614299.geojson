@@ -26,6 +26,12 @@
     "lbl:bbox":"101.39942,6.62897,101.43942,6.66897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039918561825: \"283e4183-8427-40a3-9925-88551fa7e43a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7881658
+        "gn:id":7881658,
+        "ovtr:id":"283e4183-8427-40a3-9925-88551fa7e43a"
     },
     "wof:country":"TH",
     "wof:geomhash":"d6a0c8dbe195f56b1e11c8a5777b569d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293614299,
-    "wof:lastmodified":1566658333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Cho Ba Ngae",
     "wof:parent_id":1108731525,
     "wof:placetype":"locality",

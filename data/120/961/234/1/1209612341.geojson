@@ -26,6 +26,12 @@
     "lbl:bbox":"99.37458,17.85589,99.41458,17.89589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606353567462: \"20f315cd-961b-4edc-a0eb-c19116b16fc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1154108
+        "gn:id":1154108,
+        "ovtr:id":"20f315cd-961b-4edc-a0eb-c19116b16fc4"
     },
     "wof:country":"TH",
     "wof:geomhash":"115b1312508695c0db18397559b5b171",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209612341,
-    "wof:lastmodified":1566660412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Um Long",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

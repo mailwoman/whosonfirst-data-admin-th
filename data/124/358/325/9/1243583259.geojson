@@ -26,6 +26,12 @@
     "lbl:bbox":"98.27053,8.41267,98.31053,8.45267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461352062772: \"9c3d9664-4e41-4bf2-9e06-076a5252f605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7091952
+        "gn:id":7091952,
+        "ovtr:id":"9c3d9664-4e41-4bf2-9e06-076a5252f605"
     },
     "wof:country":"TH",
     "wof:geomhash":"4eed4f9e0ba25b975d17279361853be4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243583259,
-    "wof:lastmodified":1566663966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ta Chai",
     "wof:parent_id":1108732001,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.02544,8.52997,99.06544,8.56997",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931987819826: \"74c23688-25f3-4700-a3c1-83787d161311\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8325804
+        "gn:id":8325804,
+        "ovtr:id":"74c23688-25f3-4700-a3c1-83787d161311"
     },
     "wof:country":"TH",
     "wof:geomhash":"1dec830d48f409f34449e317ac2c9e89",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343791331,
-    "wof:lastmodified":1566656887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nikhom Sam",
     "wof:parent_id":1108731743,
     "wof:placetype":"locality",

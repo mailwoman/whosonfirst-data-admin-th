@@ -26,6 +26,12 @@
     "lbl:bbox":"100.90072,19.18344,100.94072,19.22344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964683413922: \"7d1a219f-6061-45ea-a96d-b0c531f8f423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8230206
+        "gn:id":8230206,
+        "ovtr:id":"7d1a219f-6061-45ea-a96d-b0c531f8f423"
     },
     "wof:country":"TH",
     "wof:geomhash":"ba23b8154f2fd5cf65ae0803c3c630b7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327053091,
-    "wof:lastmodified":1566655525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Siao",
     "wof:parent_id":890466167,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.35781,17.32278,100.39781,17.36278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877230360762: \"fb585607-6e3e-4744-b987-d30a16fb72f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8205857
+        "gn:id":8205857,
+        "ovtr:id":"fb585607-6e3e-4744-b987-d30a16fb72f2"
     },
     "wof:country":"TH",
     "wof:geomhash":"8f824f7fce0f5ecf4bde51634041f467",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343834621,
-    "wof:lastmodified":1566656916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pong Kae",
     "wof:parent_id":890466287,
     "wof:placetype":"locality",

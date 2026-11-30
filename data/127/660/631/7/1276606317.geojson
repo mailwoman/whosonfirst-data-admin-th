@@ -26,6 +26,12 @@
     "lbl:bbox":"100.38194,14.29572,100.42194,14.33572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146017002339: \"473ad45a-1480-4923-b051-92bd3d228582\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613513
+        "gn:id":1613513,
+        "ovtr:id":"473ad45a-1480-4923-b051-92bd3d228582"
     },
     "wof:country":"TH",
     "wof:geomhash":"1a2875c21fa24d613e61e0e1a5ffd7c6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276606317,
-    "wof:lastmodified":1566659172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sam Ko",
     "wof:parent_id":890465935,
     "wof:placetype":"locality",

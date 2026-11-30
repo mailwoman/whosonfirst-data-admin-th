@@ -26,6 +26,12 @@
     "lbl:bbox":"101.27889,17.32697,101.31889,17.36697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668104549484: \"d2120568-59cb-4625-b474-457e4c602f9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041273
+        "gn:id":8041273,
+        "ovtr:id":"d2120568-59cb-4625-b474-457e4c602f9d"
     },
     "wof:country":"TH",
     "wof:geomhash":"26d9431d51ae8829c0d608fdefb079cd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309781685,
-    "wof:lastmodified":1566662940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tha Manao",
     "wof:parent_id":1108731751,
     "wof:placetype":"locality",

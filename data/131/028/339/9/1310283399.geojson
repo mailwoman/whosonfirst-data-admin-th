@@ -26,6 +26,12 @@
     "lbl:bbox":"100.20422,17.5732,100.24422,17.6132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214063063241: \"d9bcb326-023e-4adb-b346-6bc993a60a24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8136567
+        "gn:id":8136567,
+        "ovtr:id":"d9bcb326-023e-4adb-b346-6bc993a60a24"
     },
     "wof:country":"TH",
     "wof:geomhash":"a4d248abe6e493e2349a26e519707cb4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310283399,
-    "wof:lastmodified":1566662292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Den Kratai",
     "wof:parent_id":890466775,
     "wof:placetype":"locality",

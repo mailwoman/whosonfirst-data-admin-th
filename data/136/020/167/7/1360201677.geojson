@@ -26,6 +26,12 @@
     "lbl:bbox":"105.30431,15.37733,105.34431,15.41733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767323080676: \"67dcc397-291e-4399-815e-91cfa7010efd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1602868
+        "gn:id":1602868,
+        "ovtr:id":"67dcc397-291e-4399-815e-91cfa7010efd"
     },
     "wof:country":"TH",
     "wof:geomhash":"6ccc08f1c1f8385fe75213909119dcd3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360201677,
-    "wof:lastmodified":1566662735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kham Lai",
     "wof:parent_id":1108731889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"105.02197,15.50686,105.06197,15.54686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102115607783: \"86d87779-c830-46fc-95be-8b094b71f219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613343
+        "gn:id":1613343,
+        "ovtr:id":"86d87779-c830-46fc-95be-8b094b71f219"
     },
     "wof:country":"TH",
     "wof:geomhash":"f3d03a9f537cace67a838f38db8cdcba",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193041325,
-    "wof:lastmodified":1566661107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Saphue",
     "wof:parent_id":890466223,
     "wof:placetype":"locality",

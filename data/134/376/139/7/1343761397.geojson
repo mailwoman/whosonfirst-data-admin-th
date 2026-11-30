@@ -26,6 +26,12 @@
     "lbl:bbox":"100.73181,18.70494,100.77181,18.74494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313840456027: \"6d79dadd-2308-489e-b4d6-a76b4f98fc70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8231016
+        "gn:id":8231016,
+        "ovtr:id":"6d79dadd-2308-489e-b4d6-a76b4f98fc70"
     },
     "wof:country":"TH",
     "wof:geomhash":"de6656fecb92d93a8f2ec1a71504de37",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343761397,
-    "wof:lastmodified":1566657008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Du Ton Hang",
     "wof:parent_id":890466613,
     "wof:placetype":"locality",

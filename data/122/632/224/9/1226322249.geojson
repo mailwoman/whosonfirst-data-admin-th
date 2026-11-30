@@ -26,6 +26,12 @@
     "lbl:bbox":"100.17158,16.89739,100.21158,16.93739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753428932022: \"4c7e0daf-3ab6-450c-b402-a6fb0ee03946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614428
+        "gn:id":1614428,
+        "ovtr:id":"4c7e0daf-3ab6-450c-b402-a6fb0ee03946"
     },
     "wof:country":"TH",
     "wof:geomhash":"80317b8a6294b9c4d6a7cb4eab3ae170",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226322249,
-    "wof:lastmodified":1566665494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phai Kho Don",
     "wof:parent_id":890466019,
     "wof:placetype":"locality",

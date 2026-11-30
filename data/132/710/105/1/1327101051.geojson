@@ -26,6 +26,12 @@
     "lbl:bbox":"102.07667,14.80503,102.11667,14.84503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333591938627: \"feb72fa7-fabc-40ae-a3e6-de0372d340e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1599994
+        "gn:id":1599994,
+        "ovtr:id":"feb72fa7-fabc-40ae-a3e6-de0372d340e5"
     },
     "wof:country":"TH",
     "wof:geomhash":"f8e60f20c668a7c408e380a0dd6d1f91",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327101051,
-    "wof:lastmodified":1566656186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Phluang Yai",
     "wof:parent_id":890466785,
     "wof:placetype":"locality",

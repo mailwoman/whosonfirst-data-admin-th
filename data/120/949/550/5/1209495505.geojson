@@ -26,6 +26,12 @@
     "lbl:bbox":"99.84294,16.4715,99.88294,16.5115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845158674148: \"879e4df5-d4e6-4baf-a008-79f5413bfd75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8387973
+        "gn:id":8387973,
+        "ovtr:id":"879e4df5-d4e6-4baf-a008-79f5413bfd75"
     },
     "wof:country":"TH",
     "wof:geomhash":"3c4f9e940ca8caf20a9aaf807853c24e",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209495505,
-    "wof:lastmodified":1566660309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Prong Takhong",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

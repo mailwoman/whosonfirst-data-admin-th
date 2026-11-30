@@ -26,6 +26,12 @@
     "lbl:bbox":"100.00269,14.07433,100.04269,14.11433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367248937403: \"49b0110a-9b36-4225-afc5-b0268a0b83e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1615391
+        "gn:id":1615391,
+        "ovtr:id":"49b0110a-9b36-4225-afc5-b0268a0b83e7"
     },
     "wof:country":"TH",
     "wof:geomhash":"c7f739a75fee5b2d275a48d4c3950dc8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276254101,
-    "wof:lastmodified":1566659471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Mu",
     "wof:parent_id":1108731323,
     "wof:placetype":"locality",

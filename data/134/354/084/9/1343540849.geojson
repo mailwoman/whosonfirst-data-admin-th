@@ -26,6 +26,12 @@
     "lbl:bbox":"100.14172,16.77011,100.18172,16.81011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074496195941: \"774159ad-3d7a-489b-bb94-193651bb047d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8205683
+        "gn:id":8205683,
+        "ovtr:id":"774159ad-3d7a-489b-bb94-193651bb047d"
     },
     "wof:country":"TH",
     "wof:geomhash":"e3f0302678e0a42d786608212840f61a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343540849,
-    "wof:lastmodified":1566656588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Prong Mo Khao",
     "wof:parent_id":890465827,
     "wof:placetype":"locality",

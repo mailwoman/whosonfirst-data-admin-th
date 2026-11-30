@@ -26,6 +26,12 @@
     "lbl:bbox":"98.15847,17.32156,98.19847,17.36156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651526270540: \"5eca92ce-fb18-49c3-bdb4-ea302bba2b24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7577610
+        "gn:id":7577610,
+        "ovtr:id":"5eca92ce-fb18-49c3-bdb4-ea302bba2b24"
     },
     "wof:country":"TH",
     "wof:geomhash":"52d70ff5bfaed8ce5b56f97d8d594b8e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277066587,
-    "wof:lastmodified":1566658823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Loe Ru Kro Tha",
     "wof:parent_id":890466191,
     "wof:placetype":"locality",

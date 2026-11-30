@@ -26,6 +26,12 @@
     "lbl:bbox":"100.52939,14.30472,100.56939,14.34472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465122458866: \"33be6462-fd8e-430c-90b0-6c711fe5cc7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8698197
+        "gn:id":8698197,
+        "ovtr:id":"33be6462-fd8e-430c-90b0-6c711fe5cc7e"
     },
     "wof:country":"TH",
     "wof:geomhash":"5eefd3f2417cd749d7f38d26ef5c8ced",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193066807,
-    "wof:lastmodified":1566661007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bang Kracha",
     "wof:parent_id":890465897,
     "wof:placetype":"locality",

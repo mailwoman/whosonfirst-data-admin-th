@@ -26,6 +26,12 @@
     "lbl:bbox":"103.12272,14.87644,103.16272,14.91644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571868019244: \"98be5f85-0af4-4128-94da-84386229c0ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1615169
+        "gn:id":1615169,
+        "ovtr:id":"98be5f85-0af4-4128-94da-84386229c0ed"
     },
     "wof:country":"TH",
     "wof:geomhash":"5fa18f16dc978167f8f15d3fb1631d54",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226489403,
-    "wof:lastmodified":1566665985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Prue Yai",
     "wof:parent_id":890466883,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.23228,19.9725,99.27228,20.0125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202511497391: \"5d466274-2858-4812-bdc4-8f72778b13e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7505506
+        "gn:id":7505506,
+        "ovtr:id":"5d466274-2858-4812-bdc4-8f72778b13e5"
     },
     "wof:country":"TH",
     "wof:geomhash":"06e0005844c95b639aefda3335121f59",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327335623,
-    "wof:lastmodified":1566655571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pancha Phatthana",
     "wof:parent_id":890467229,
     "wof:placetype":"locality",

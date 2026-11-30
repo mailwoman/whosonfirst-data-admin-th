@@ -26,6 +26,12 @@
     "lbl:bbox":"103.22086,15.59022,103.26086,15.63022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823894566801: \"01eb10ab-5c3d-4f8a-bf13-461b04f3f9d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8733097
+        "gn:id":8733097,
+        "ovtr:id":"01eb10ab-5c3d-4f8a-bf13-461b04f3f9d8"
     },
     "wof:country":"TH",
     "wof:geomhash":"09d3c38d152eb422f5f1b28e50de1092",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225800615,
-    "wof:lastmodified":1566665658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phan Aen",
     "wof:parent_id":1108731715,
     "wof:placetype":"locality",

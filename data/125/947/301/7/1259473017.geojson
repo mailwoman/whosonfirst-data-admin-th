@@ -26,6 +26,12 @@
     "lbl:bbox":"97.9364,17.55336,97.9764,17.59336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617923522270: \"3525d1f5-9437-4df6-99fc-6b8a1197f4dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7452751
+        "gn:id":7452751,
+        "ovtr:id":"3525d1f5-9437-4df6-99fc-6b8a1197f4dd"
     },
     "wof:country":"TH",
     "wof:geomhash":"ebb13b47f6acb32d66d3b94997336c8d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259473017,
-    "wof:lastmodified":1566664702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Cha Wang",
     "wof:parent_id":890466191,
     "wof:placetype":"locality",

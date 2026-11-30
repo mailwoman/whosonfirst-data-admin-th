@@ -26,6 +26,12 @@
     "lbl:bbox":"99.28614,7.35089,99.32614,7.39089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943342753644: \"a0bd5b58-a7c2-4bc3-852b-b8ca352028af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156818
+        "gn:id":1156818,
+        "ovtr:id":"a0bd5b58-a7c2-4bc3-852b-b8ca352028af"
     },
     "wof:country":"TH",
     "wof:geomhash":"8ab77329134fadba5a565b44fde8c57e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309935251,
-    "wof:lastmodified":1566663054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ko Muk",
     "wof:parent_id":1108802613,
     "wof:placetype":"locality",

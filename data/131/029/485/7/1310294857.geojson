@@ -26,6 +26,12 @@
     "lbl:bbox":"98.67378,16.94853,98.71378,16.98853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814886639985: \"c7f828ee-d74c-41a9-a2e3-404394d46606\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7581222
+        "gn:id":7581222,
+        "ovtr:id":"c7f828ee-d74c-41a9-a2e3-404394d46606"
     },
     "wof:country":"TH",
     "wof:geomhash":"c4aaae6b0cbfbc697836548ee92c228b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310294857,
-    "wof:lastmodified":1566662239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Doi Pek",
     "wof:parent_id":890466271,
     "wof:placetype":"locality",

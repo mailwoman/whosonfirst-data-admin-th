@@ -26,6 +26,12 @@
     "lbl:bbox":"102.4615,11.80772,102.5015,11.84772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065753187971: \"76fdd8d1-c293-4396-a8a7-8f112bd8f3c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7930508
+        "gn:id":7930508,
+        "ovtr:id":"76fdd8d1-c293-4396-a8a7-8f112bd8f3c7"
     },
     "wof:country":"TH",
     "wof:geomhash":"21e79c02d7fda5b88f5fa0ea608b2956",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326546893,
-    "wof:lastmodified":1566656063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ao Ta Long",
     "wof:parent_id":1108731419,
     "wof:placetype":"locality",

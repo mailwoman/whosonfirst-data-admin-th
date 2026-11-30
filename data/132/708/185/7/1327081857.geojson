@@ -26,6 +26,12 @@
     "lbl:bbox":"102.06936,16.06203,102.10936,16.10203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437580267357: \"0799daf9-ba06-476e-a011-2ef8e08c89db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8371322
+        "gn:id":8371322,
+        "ovtr:id":"0799daf9-ba06-476e-a011-2ef8e08c89db"
     },
     "wof:country":"TH",
     "wof:geomhash":"c867e07edd0b0bc784d6b5f9a9c7af65",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327081857,
-    "wof:lastmodified":1566654871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pong Chang",
     "wof:parent_id":1108731313,
     "wof:placetype":"locality",

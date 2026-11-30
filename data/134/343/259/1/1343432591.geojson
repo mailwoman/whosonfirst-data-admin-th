@@ -26,6 +26,12 @@
     "lbl:bbox":"100.597,15.65583,100.637,15.69583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009713817993: \"84d56b93-6458-4b4f-8cbe-c3dc14d593f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8345730
+        "gn:id":8345730,
+        "ovtr:id":"84d56b93-6458-4b4f-8cbe-c3dc14d593f5"
     },
     "wof:country":"TH",
     "wof:geomhash":"77cbd14a2e50953b3a8ba81b94c039c5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343432591,
-    "wof:lastmodified":1566657650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Takrut Phiban",
     "wof:parent_id":1108731695,
     "wof:placetype":"locality",

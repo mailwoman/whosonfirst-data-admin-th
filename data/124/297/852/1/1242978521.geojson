@@ -26,6 +26,12 @@
     "lbl:bbox":"99.05992,19.40978,99.09992,19.44978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729229829904: \"033b4ced-da08-47b3-b7a3-c7b69b2d1693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7782560
+        "gn:id":7782560,
+        "ovtr:id":"033b4ced-da08-47b3-b7a3-c7b69b2d1693"
     },
     "wof:country":"TH",
     "wof:geomhash":"797f3c1227178e02c29901e158aa1c6c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242978521,
-    "wof:lastmodified":1566664201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Ma Yao",
     "wof:parent_id":1108802591,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.10247,13.49844,102.14247,13.53844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122100861839: \"9a1f8ca8-e41b-4694-8c31-6b5307d902a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8760426
+        "gn:id":8760426,
+        "ovtr:id":"9a1f8ca8-e41b-4694-8c31-6b5307d902a5"
     },
     "wof:country":"TH",
     "wof:geomhash":"704a21e297d54ee7f5043a1610f3c73e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360101899,
-    "wof:lastmodified":1566662795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phet Samran",
     "wof:parent_id":1108732051,
     "wof:placetype":"locality",

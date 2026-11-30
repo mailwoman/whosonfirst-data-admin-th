@@ -26,6 +26,12 @@
     "lbl:bbox":"102.04214,17.36164,102.08214,17.40164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951689157269: \"67429337-8c8c-449b-a27f-94029165b621\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8460013
+        "gn:id":8460013,
+        "ovtr:id":"67429337-8c8c-449b-a27f-94029165b621"
     },
     "wof:country":"TH",
     "wof:geomhash":"b3a0f2e080a8dc2adf567807771df0b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310221987,
-    "wof:lastmodified":1566661914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Sim",
     "wof:parent_id":1108731551,
     "wof:placetype":"locality",

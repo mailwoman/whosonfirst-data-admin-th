@@ -26,6 +26,12 @@
     "lbl:bbox":"103.55294,16.23706,103.59294,16.27706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903280927197: \"10c6dd79-2a05-4e39-9359-0d49345ff8e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8653337
+        "gn:id":8653337,
+        "ovtr:id":"10c6dd79-2a05-4e39-9359-0d49345ff8e7"
     },
     "wof:country":"TH",
     "wof:geomhash":"56794b3e2c3bd5be8753f7b9860c90a4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226706061,
-    "wof:lastmodified":1566665955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hua Haet",
     "wof:parent_id":1108731319,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.74242,14.35286,99.78242,14.39286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873655566636: \"dbde565f-c9e5-41bc-b61d-65d6be76c54e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8455924
+        "gn:id":8455924,
+        "ovtr:id":"dbde565f-c9e5-41bc-b61d-65d6be76c54e"
     },
     "wof:country":"TH",
     "wof:geomhash":"28559af259147b22676ca962a842cd2f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276803195,
-    "wof:lastmodified":1566659039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sa Chan Thong",
     "wof:parent_id":890465747,
     "wof:placetype":"locality",

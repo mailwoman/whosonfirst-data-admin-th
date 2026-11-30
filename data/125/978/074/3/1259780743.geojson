@@ -26,6 +26,12 @@
     "lbl:bbox":"99.28842,18.24292,99.32842,18.28292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326257535644: \"1f6cf6a7-2abc-4c3b-9cf0-23495e6d1b1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8266922
+        "gn:id":8266922,
+        "ovtr:id":"1f6cf6a7-2abc-4c3b-9cf0-23495e6d1b1d"
     },
     "wof:country":"TH",
     "wof:geomhash":"5e061c31ca0e3470d3baa61399007be4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259780743,
-    "wof:lastmodified":1566664700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Pong Han",
     "wof:parent_id":890466105,
     "wof:placetype":"locality",

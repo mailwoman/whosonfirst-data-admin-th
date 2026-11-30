@@ -26,6 +26,12 @@
     "lbl:bbox":"101.87339,13.9625,101.91339,14.0025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217261293647: \"9ac84fdb-6143-4158-81cd-444cec00e833\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8749193
+        "gn:id":8749193,
+        "ovtr:id":"9ac84fdb-6143-4158-81cd-444cec00e833"
     },
     "wof:country":"TH",
     "wof:geomhash":"c90c1abd0f69680a86ea5040865e0a7c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293123983,
-    "wof:lastmodified":1566658176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pu Siao",
     "wof:parent_id":1108731305,
     "wof:placetype":"locality",

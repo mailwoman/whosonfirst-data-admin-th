@@ -26,6 +26,12 @@
     "lbl:bbox":"99.07794,17.44319,99.11794,17.48319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056222480324: \"a9e7b037-8e48-492c-b753-211eb995f5f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267381
+        "gn:id":8267381,
+        "ovtr:id":"a9e7b037-8e48-492c-b753-211eb995f5f7"
     },
     "wof:country":"TH",
     "wof:geomhash":"67847c3c1f5319e71d1bfdb0402adb66",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343849987,
-    "wof:lastmodified":1566656972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Rom Mai Yang",
     "wof:parent_id":1108731503,
     "wof:placetype":"locality",

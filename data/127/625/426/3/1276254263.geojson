@@ -26,6 +26,12 @@
     "lbl:bbox":"101.31528,12.775,101.35528,12.815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034937161277: \"48294a3b-9f5f-4eeb-9cce-6c447b52d942\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620299
+        "gn:id":1620299,
+        "ovtr:id":"48294a3b-9f5f-4eeb-9cce-6c447b52d942"
     },
     "wof:country":"TH",
     "wof:geomhash":"c3c62b3155aed343850da0a98243380d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276254263,
-    "wof:lastmodified":1566659469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Chak Thong Lang",
     "wof:parent_id":1108731115,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.02686,15.45194,100.06686,15.49194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479192443234: \"29e71b2c-8620-4b56-8377-71818661c90c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8344687
+        "gn:id":8344687,
+        "ovtr:id":"29e71b2c-8620-4b56-8377-71818661c90c"
     },
     "wof:country":"TH",
     "wof:geomhash":"24a4d4be6495b8fcdf72de6011ad4631",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309969767,
-    "wof:lastmodified":1566662885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Khro",
     "wof:parent_id":1108731763,
     "wof:placetype":"locality",

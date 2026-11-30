@@ -26,6 +26,12 @@
     "lbl:bbox":"101.47067,13.58392,101.51067,13.62392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427355313498: \"3a76a5ca-7374-460d-9c49-3856cd81568a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7853195
+        "gn:id":7853195,
+        "ovtr:id":"3a76a5ca-7374-460d-9c49-3856cd81568a"
     },
     "wof:country":"TH",
     "wof:geomhash":"04857033162664a1bf5bce0f5801811d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243380523,
-    "wof:lastmodified":1566663317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Nong Khla",
     "wof:parent_id":890466343,
     "wof:placetype":"locality",

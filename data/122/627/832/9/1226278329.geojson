@@ -26,6 +26,12 @@
     "lbl:bbox":"102.04978,13.50506,102.08978,13.54506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418301096422: \"da1334ec-429f-4f73-a05a-37693f46d87a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8760425
+        "gn:id":8760425,
+        "ovtr:id":"da1334ec-429f-4f73-a05a-37693f46d87a"
     },
     "wof:country":"TH",
     "wof:geomhash":"796d6cda10a5e59e268e08b769ac67bf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226278329,
-    "wof:lastmodified":1566665285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phet Phana Nikhom",
     "wof:parent_id":1108732051,
     "wof:placetype":"locality",

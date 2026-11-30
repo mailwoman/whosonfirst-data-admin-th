@@ -26,6 +26,12 @@
     "lbl:bbox":"104.45206,16.25806,104.49206,16.29806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190466427036: \"95efddb5-abbf-4b99-acd4-50cc6118f8df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1604159
+        "gn:id":1604159,
+        "ovtr:id":"95efddb5-abbf-4b99-acd4-50cc6118f8df"
     },
     "wof:country":"TH",
     "wof:geomhash":"4289d1066cafbed37bc47116b1d5bf9d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259812841,
-    "wof:lastmodified":1566665085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kut Chiang Mi",
     "wof:parent_id":1108731481,
     "wof:placetype":"locality",

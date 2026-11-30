@@ -26,6 +26,12 @@
     "lbl:bbox":"98.18928,17.40653,98.22928,17.44653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460820652325: \"512407c2-10cb-4e95-9461-98131bcb29fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7577584
+        "gn:id":7577584,
+        "ovtr:id":"512407c2-10cb-4e95-9461-98131bcb29fd"
     },
     "wof:country":"TH",
     "wof:geomhash":"c6e853a75c940a2cff9208ef192ba872",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242762373,
-    "wof:lastmodified":1566664095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mo Le Tha",
     "wof:parent_id":890466191,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.05614,16.17644,104.09614,16.21644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827377450844: \"da7015b6-53eb-4d35-9b7a-dbdc74eee55e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8683974
+        "gn:id":8683974,
+        "ovtr:id":"da7015b6-53eb-4d35-9b7a-dbdc74eee55e"
     },
     "wof:country":"TH",
     "wof:geomhash":"8d4a5a8b30eebcd740fb873308d36fea",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277031523,
-    "wof:lastmodified":1566659402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phrom Sawan",
     "wof:parent_id":1108731733,
     "wof:placetype":"locality",

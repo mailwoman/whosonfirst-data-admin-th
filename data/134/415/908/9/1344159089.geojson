@@ -26,6 +26,12 @@
     "lbl:bbox":"98.85683,18.51156,98.89683,18.55156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889114838536: \"3a165b65-7e30-484b-9a1d-a4a72666e40d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7790865
+        "gn:id":7790865,
+        "ovtr:id":"3a165b65-7e30-484b-9a1d-a4a72666e40d"
     },
     "wof:country":"TH",
     "wof:geomhash":"88b8fcd88c376c48aeef8d060855dead",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344159089,
-    "wof:lastmodified":1566656758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban San Kawan",
     "wof:parent_id":890467097,
     "wof:placetype":"locality",

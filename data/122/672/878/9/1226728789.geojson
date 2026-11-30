@@ -26,6 +26,12 @@
     "lbl:bbox":"100.14658,16.489,100.18658,16.529",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136990015343: \"f68d5f31-d3b8-490a-8c42-c1ea05037c58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616496
+        "gn:id":1616496,
+        "ovtr:id":"f68d5f31-d3b8-490a-8c42-c1ea05037c58"
     },
     "wof:country":"TH",
     "wof:geomhash":"9159fba8f295116c1f3a865e5c899df2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226728789,
-    "wof:lastmodified":1566665131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na",
     "wof:parent_id":1108731831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"98.78297,16.77253,98.82297,16.81253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702196970681: \"b4a1adfb-7aae-40a6-9ece-5fd2413c94ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1157434
+        "gn:id":1157434,
+        "ovtr:id":"b4a1adfb-7aae-40a6-9ece-5fd2413c94ff"
     },
     "wof:country":"TH",
     "wof:geomhash":"fd4543cfe5d9474e20264c4b223f4de7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276646091,
-    "wof:lastmodified":1566659740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Phlu",
     "wof:parent_id":890466271,
     "wof:placetype":"locality",

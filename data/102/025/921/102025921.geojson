@@ -14,6 +14,12 @@
     "lbl:longitude":99.244908,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961180852111: \"19cd7064-ae77-41e8-8280-e682fd18b6e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":8.564683,
     "mps:longitude":99.244908,
     "mz:hierarchy_label":1,
@@ -43,6 +49,7 @@
     "wof:concordances":{
         "gn:id":7510875,
         "gp:id":1225591,
+        "ovtr:id":"19cd7064-ae77-41e8-8280-e682fd18b6e0",
         "qs_pg:id":1245638
     },
     "wof:country":"TH",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":102025921,
-    "wof:lastmodified":1582314757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phrasaeng",
     "wof:parent_id":1108731743,
     "wof:placetype":"locality",

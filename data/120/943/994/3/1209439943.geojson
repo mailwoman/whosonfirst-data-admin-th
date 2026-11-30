@@ -26,6 +26,12 @@
     "lbl:bbox":"101.46486,6.24303,101.50486,6.28303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171068498916: \"10bbbe2b-53f1-4318-b365-960dc13f6d7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1941289
+        "gn:id":1941289,
+        "ovtr:id":"10bbbe2b-53f1-4318-b365-960dc13f6d7e"
     },
     "wof:country":"TH",
     "wof:geomhash":"25543e1956343c7d577b493ba674ff3d",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209439943,
-    "wof:lastmodified":1566660852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Suan Phlu",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

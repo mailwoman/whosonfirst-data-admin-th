@@ -26,6 +26,12 @@
     "lbl:bbox":"103.23336,14.86822,103.27336,14.90822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248227957409: \"bdce5829-4576-458c-80d2-545347581f2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9283052
+        "gn:id":9283052,
+        "ovtr:id":"bdce5829-4576-458c-80d2-545347581f2e"
     },
     "wof:country":"TH",
     "wof:geomhash":"c5d0ddea1f5b61d6caf2aff296aa5ca0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309867033,
-    "wof:lastmodified":1566663179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Anothai",
     "wof:parent_id":1108802635,
     "wof:placetype":"locality",

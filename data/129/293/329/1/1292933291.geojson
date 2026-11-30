@@ -26,6 +26,12 @@
     "lbl:bbox":"99.91333,19.16333,99.95333,19.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358791518228: \"d5882dda-71cb-4e9f-bcc7-4b69f7a1c349\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1117849
+        "gn:id":1117849,
+        "ovtr:id":"d5882dda-71cb-4e9f-bcc7-4b69f7a1c349"
     },
     "wof:country":"TH",
     "wof:geomhash":"0bac4a63c38dc9af8a46d9357d341370",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292933291,
-    "wof:lastmodified":1566658045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sa La",
     "wof:parent_id":890467463,
     "wof:placetype":"locality",

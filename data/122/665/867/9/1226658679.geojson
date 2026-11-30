@@ -26,6 +26,12 @@
     "lbl:bbox":"99.11389,18.88661,99.15389,18.92661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445140956892: \"26f2e88a-e485-45fd-8bc8-50356e215061\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7786447
+        "gn:id":7786447,
+        "ovtr:id":"26f2e88a-e485-45fd-8bc8-50356e215061"
     },
     "wof:country":"TH",
     "wof:geomhash":"0ec7ff605f214b3fef19bdd222eb9187",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226658679,
-    "wof:lastmodified":1566666111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Talat Mai",
     "wof:parent_id":890467381,
     "wof:placetype":"locality",

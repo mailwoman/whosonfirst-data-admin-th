@@ -21,6 +21,13 @@
     "lbl:longitude":100.988878,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1619422: \"Bang Lamung District\tADM2\tTH\tadmin1 46\tadmin2 2004\"",
+            "property":"wof:parent_id",
+            "url":"https://www.geonames.org/1619422"
+        }
+    ],
     "meso:admin1_en":"CHONBURI",
     "meso:diss_me":"Bang LamungCHONBURI",
     "meso:gadm_admin":"Bang Lamung",
@@ -127,9 +134,9 @@
     "statoids:timezone":"7",
     "statoids:type":"district",
     "wof:belongsto":[
-        102191569,
         85632293,
-        85678625
+        85678795,
+        102191569
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -150,13 +157,13 @@
             "continent_id":102191569,
             "country_id":85632293,
             "county_id":890466015,
-            "region_id":85678625
+            "region_id":85678795
         }
     ],
     "wof:id":890466015,
-    "wof:lastmodified":1695886436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bang Lamung",
-    "wof:parent_id":85678625,
+    "wof:parent_id":85678795,
     "wof:placetype":"county",
     "wof:placetype_local":"district",
     "wof:population":166305,

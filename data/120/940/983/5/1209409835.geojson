@@ -26,6 +26,12 @@
     "lbl:bbox":"99.40283,18.22369,99.44283,18.26369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385098402882: \"7d36f10d-1e15-447f-9074-fe1e62a3054d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267297
+        "gn:id":8267297,
+        "ovtr:id":"7d36f10d-1e15-447f-9074-fe1e62a3054d"
     },
     "wof:country":"TH",
     "wof:geomhash":"aea9f9718767445268d8f942a6737823",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209409835,
-    "wof:lastmodified":1566660275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Kueai",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

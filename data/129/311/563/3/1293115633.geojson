@@ -26,6 +26,12 @@
     "lbl:bbox":"99.95642,19.19492,99.99642,19.23492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144600509936: \"d58945dc-49ae-4290-aaa6-c1f1626a17fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156554
+        "gn:id":1156554,
+        "ovtr:id":"d58945dc-49ae-4290-aaa6-c1f1626a17fb"
     },
     "wof:country":"TH",
     "wof:geomhash":"5dfcb7783fd6c473ad4a75f8fc3da1e1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293115633,
-    "wof:lastmodified":1566658587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Ing San Klang",
     "wof:parent_id":890467463,
     "wof:placetype":"locality",

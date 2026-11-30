@@ -26,6 +26,12 @@
     "lbl:bbox":"103.71167,15.54661,103.75167,15.58661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125625876463: \"54d70664-f969-49c5-8355-a72a11e64530\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8683434
+        "gn:id":8683434,
+        "ovtr:id":"54d70664-f969-49c5-8355-a72a11e64530"
     },
     "wof:country":"TH",
     "wof:geomhash":"bd1fd60c2abeb62a6d65566a8136f83a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343618579,
-    "wof:lastmodified":1566657095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tang Mong",
     "wof:parent_id":1108731957,
     "wof:placetype":"locality",

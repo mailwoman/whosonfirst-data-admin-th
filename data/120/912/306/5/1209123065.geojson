@@ -26,6 +26,12 @@
     "lbl:bbox":"100.08958,13.84703,100.12958,13.88703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978977786499: \"d7915b5c-fa03-4090-a342-42167561cd0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7508619
+        "gn:id":7508619,
+        "ovtr:id":"d7915b5c-fa03-4090-a342-42167561cd0a"
     },
     "wof:country":"TH",
     "wof:geomhash":"4cdeadd8ac3fb6637141ff3d8b5c0b15",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209123065,
-    "wof:lastmodified":1566660214,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Lam Tha Pho",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

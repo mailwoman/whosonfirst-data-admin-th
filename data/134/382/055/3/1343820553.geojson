@@ -26,6 +26,12 @@
     "lbl:bbox":"100.8626,17.50006,100.9026,17.54006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566881212886: \"483504e8-d316-4e94-b035-4869a8302b0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8039112
+        "gn:id":8039112,
+        "ovtr:id":"483504e8-d316-4e94-b035-4869a8302b0d"
     },
     "wof:country":"TH",
     "wof:geomhash":"dbc8e425cfbf0a7d6b500aa7360deafb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343820553,
-    "wof:lastmodified":1566657013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Phakkam",
     "wof:parent_id":1108731547,
     "wof:placetype":"locality",

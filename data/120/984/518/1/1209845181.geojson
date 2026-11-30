@@ -26,6 +26,12 @@
     "lbl:bbox":"100.99269,14.18378,101.03269,14.22378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616202290544: \"fd5298b3-0f8a-40e0-92d2-b6c4dda90a75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1602609
+        "gn:id":1602609,
+        "ovtr:id":"fd5298b3-0f8a-40e0-92d2-b6c4dda90a75"
     },
     "wof:country":"TH",
     "wof:geomhash":"02be1d8ee9a312051df87fec090dbb09",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209845181,
-    "wof:lastmodified":1566660167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Sam Sip",
     "wof:parent_id":1108731143,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.30661,15.55464,104.34661,15.59464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662206418341: \"fa9aa3a8-3181-4bc1-9f1e-bd44cfdc6922\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8671222
+        "gn:id":8671222,
+        "ovtr:id":"fa9aa3a8-3181-4bc1-9f1e-bd44cfdc6922"
     },
     "wof:country":"TH",
     "wof:geomhash":"d437bdaf64a742ac142b97adc0452a42",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242987575,
-    "wof:lastmodified":1566664137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Mueang Noi",
     "wof:parent_id":1108731347,
     "wof:placetype":"locality",

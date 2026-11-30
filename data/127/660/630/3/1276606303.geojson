@@ -26,6 +26,12 @@
     "lbl:bbox":"100.58,14.11333,100.62,14.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222551809160: \"2190a1bb-dda3-49e1-ae57-3ec7bfd6cf58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1617089
+        "gn:id":1617089,
+        "ovtr:id":"2190a1bb-dda3-49e1-ae57-3ec7bfd6cf58"
     },
     "wof:country":"TH",
     "wof:geomhash":"deedc96573fd1cf0d1512a2657a51916",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276606303,
-    "wof:lastmodified":1566659170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Lam Rua Taek",
     "wof:parent_id":890466611,
     "wof:placetype":"locality",

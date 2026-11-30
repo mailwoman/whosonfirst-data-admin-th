@@ -26,6 +26,12 @@
     "lbl:bbox":"102.35103,16.65364,102.39103,16.69364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731082054064: \"09847b53-4d5f-4a21-9ef2-4eee6fe827f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9000996
+        "gn:id":9000996,
+        "ovtr:id":"09847b53-4d5f-4a21-9ef2-4eee6fe827f1"
     },
     "wof:country":"TH",
     "wof:geomhash":"045278c937fd8ab2b6a3487e808c614e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243319849,
-    "wof:lastmodified":1566663393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Yaplong",
     "wof:parent_id":1108731757,
     "wof:placetype":"locality",

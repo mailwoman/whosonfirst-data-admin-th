@@ -26,6 +26,12 @@
     "lbl:bbox":"102.69169,13.76839,102.73169,13.80839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775813099722: \"36688f9e-d0fe-47bd-919d-60139f009332\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614831
+        "gn:id":1614831,
+        "ovtr:id":"36688f9e-d0fe-47bd-919d-60139f009332"
     },
     "wof:country":"TH",
     "wof:geomhash":"92ddf4a339d8077e43a4222e96043fcc",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309735117,
-    "wof:lastmodified":1566663101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Makmun",
     "wof:parent_id":1108731959,
     "wof:placetype":"locality",

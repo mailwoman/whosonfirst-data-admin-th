@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16022,15.01831,102.20022,15.05831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601154891047: \"aa125337-41db-4412-99f1-12369b8d1818\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9108833
+        "gn:id":9108833,
+        "ovtr:id":"aa125337-41db-4412-99f1-12369b8d1818"
     },
     "wof:country":"TH",
     "wof:geomhash":"0204d659fe0d2fbf3d597c3c6075ba02",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343728733,
-    "wof:lastmodified":1566657632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Yung",
     "wof:parent_id":890466785,
     "wof:placetype":"locality",

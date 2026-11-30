@@ -26,6 +26,12 @@
     "lbl:bbox":"101.13503,14.24761,101.17503,14.28761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593236390881: \"4ac41367-c515-4721-9bbd-5c487ba1fc52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8773763
+        "gn:id":8773763,
+        "ovtr:id":"4ac41367-c515-4721-9bbd-5c487ba1fc52"
     },
     "wof:country":"TH",
     "wof:geomhash":"8b3bd4001928d808666cc48c7e62bca5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326665697,
-    "wof:lastmodified":1566655243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thep Prathan",
     "wof:parent_id":890466935,
     "wof:placetype":"locality",

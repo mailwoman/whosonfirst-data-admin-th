@@ -26,6 +26,12 @@
     "lbl:bbox":"101.18067,16.97394,101.22067,17.01394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583286616418: \"b9eb2854-8066-41db-8866-96095ba09d2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8565210
+        "gn:id":8565210,
+        "ovtr:id":"b9eb2854-8066-41db-8866-96095ba09d2d"
     },
     "wof:country":"TH",
     "wof:geomhash":"8c80c86df4f72b417468c1ec95ffb050",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310378637,
-    "wof:lastmodified":1566662150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kok Krathon",
     "wof:parent_id":1108731485,
     "wof:placetype":"locality",

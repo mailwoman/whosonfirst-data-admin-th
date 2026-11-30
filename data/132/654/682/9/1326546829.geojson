@@ -26,6 +26,12 @@
     "lbl:bbox":"101.87372,13.07556,101.91372,13.11556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714345215931: \"094265cd-42ec-43c5-83e1-f56e26124db7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7922308
+        "gn:id":7922308,
+        "ovtr:id":"094265cd-42ec-43c5-83e1-f56e26124db7"
     },
     "wof:country":"TH",
     "wof:geomhash":"9184e628171c093fc401bc3d8218ae12",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326546829,
-    "wof:lastmodified":1566656075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hin Dat",
     "wof:parent_id":1108731309,
     "wof:placetype":"locality",

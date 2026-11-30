@@ -26,6 +26,12 @@
     "lbl:bbox":"99.89889,20.18108,99.93889,20.22108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452828168214: \"98c82901-0a52-4f3b-ae50-62a4ea57f897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1464052
+        "gn:id":1464052,
+        "ovtr:id":"98c82901-0a52-4f3b-ae50-62a4ea57f897"
     },
     "wof:country":"TH",
     "wof:geomhash":"a01b44b815b5d26b407cf129649603a7",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209516011,
-    "wof:lastmodified":1566660556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa San",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.2245,16.52378,102.2645,16.56378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374633843856: \"5ea20ab7-89ec-481a-9d22-fedfc5875077\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9001395
+        "gn:id":9001395,
+        "ovtr:id":"5ea20ab7-89ec-481a-9d22-fedfc5875077"
     },
     "wof:country":"TH",
     "wof:geomhash":"dcb82483393740a4aeffeb2f6194a892",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242645937,
-    "wof:lastmodified":1566664170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Sommo",
     "wof:parent_id":890467315,
     "wof:placetype":"locality",

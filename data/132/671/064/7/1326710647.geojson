@@ -26,6 +26,12 @@
     "lbl:bbox":"99.24817,16.60869,99.28817,16.64869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124121858444: \"3412b1f5-3ab3-4c27-ac1a-dead22eb62e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8386230
+        "gn:id":8386230,
+        "ovtr:id":"3412b1f5-3ab3-4c27-ac1a-dead22eb62e2"
     },
     "wof:country":"TH",
     "wof:geomhash":"7bd028790749865ed24aff67f304d5e4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326710647,
-    "wof:lastmodified":1566655724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bung Takhro",
     "wof:parent_id":890466023,
     "wof:placetype":"locality",

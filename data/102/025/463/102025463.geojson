@@ -17,6 +17,12 @@
     "lbl:longitude":101.695057,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021530712971: \"7c5e479c-3dc4-489d-a6c9-601e38505655\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":17.910804,
     "mps:longitude":101.695057,
     "mz:hierarchy_label":1,
@@ -115,6 +121,7 @@
         "fct:id":"07cf25b6-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":1611200,
         "gp:id":1225130,
+        "ovtr:id":"7c5e479c-3dc4-489d-a6c9-601e38505655",
         "qs_pg:id":264060,
         "wd:id":"Q475387",
         "wk:page":"Chiang Khan District"
@@ -134,7 +141,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690868714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chiang Khan",
     "wof:parent_id":1108802593,
     "wof:placetype":"locality",

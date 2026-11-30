@@ -26,6 +26,12 @@
     "lbl:bbox":"98.86639,18.56667,98.90639,18.60667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312728889254: \"5b4f1777-81ca-4d21-ab70-1ae09e3da760\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1118517
+        "gn:id":1118517,
+        "ovtr:id":"5b4f1777-81ca-4d21-ab70-1ae09e3da760"
     },
     "wof:country":"TH",
     "wof:geomhash":"0a6d2e581e58a62f2a543b170d516c16",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209622953,
-    "wof:lastmodified":1566659996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Pla Siu",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

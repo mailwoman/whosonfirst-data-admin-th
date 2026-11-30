@@ -26,6 +26,12 @@
     "lbl:bbox":"102.61119,12.42764,102.65119,12.46764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849069465304: \"1a0d17a3-25c4-493f-ac0c-4de16a083712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1620047
+        "gn:id":1620047,
+        "ovtr:id":"1a0d17a3-25c4-493f-ac0c-4de16a083712"
     },
     "wof:country":"TH",
     "wof:geomhash":"5a76b100601c7705750972180085fe1a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310022761,
-    "wof:lastmodified":1566662492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dan Chum Phon",
     "wof:parent_id":1108731191,
     "wof:placetype":"locality",

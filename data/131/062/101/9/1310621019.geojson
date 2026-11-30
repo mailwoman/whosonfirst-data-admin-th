@@ -26,6 +26,12 @@
     "lbl:bbox":"100.18028,18.4915,100.22028,18.5315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847336130725: \"068d83a5-e296-4c58-ba53-45d69a81c51f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614726
+        "gn:id":1614726,
+        "ovtr:id":"068d83a5-e296-4c58-ba53-45d69a81c51f"
     },
     "wof:country":"TH",
     "wof:geomhash":"aec0d11436b8680930c921dcd2245485",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310621019,
-    "wof:lastmodified":1566662006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa Daeng",
     "wof:parent_id":890466229,
     "wof:placetype":"locality",

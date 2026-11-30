@@ -26,6 +26,12 @@
     "lbl:bbox":"102.04767,14.89044,102.08767,14.93044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126902857588: \"c6448e99-76f1-4a1d-a73d-97369743100a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1615193
+        "gn:id":1615193,
+        "ovtr:id":"c6448e99-76f1-4a1d-a73d-97369743100a"
     },
     "wof:country":"TH",
     "wof:geomhash":"935124322566849b774386de3dad7da4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276406267,
-    "wof:lastmodified":1566659574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Pru",
     "wof:parent_id":890466785,
     "wof:placetype":"locality",

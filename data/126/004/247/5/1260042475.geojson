@@ -26,6 +26,12 @@
     "lbl:bbox":"101.86572,17.28392,101.90572,17.32392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653524230771: \"3c7537d2-b631-4276-a57e-a83901f87211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8063861
+        "gn:id":8063861,
+        "ovtr:id":"3c7537d2-b631-4276-a57e-a83901f87211"
     },
     "wof:country":"TH",
     "wof:geomhash":"384a8cbeaca45c61a4b8e37f6bfdf87a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260042475,
-    "wof:lastmodified":1566661619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Si Wilai",
     "wof:parent_id":1108732063,
     "wof:placetype":"locality",

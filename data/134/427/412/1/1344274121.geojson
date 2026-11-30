@@ -26,6 +26,12 @@
     "lbl:bbox":"99.166,7.90489,99.206,7.94489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984022416518: \"169e55c1-7650-4a17-9283-859a15823bb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8271601
+        "gn:id":8271601,
+        "ovtr:id":"169e55c1-7650-4a17-9283-859a15823bb1"
     },
     "wof:country":"TH",
     "wof:geomhash":"1db7a035ffba0acd7c932433181907aa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344274121,
-    "wof:lastmodified":1566657440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Saeng Poeng",
     "wof:parent_id":1108802621,
     "wof:placetype":"locality",

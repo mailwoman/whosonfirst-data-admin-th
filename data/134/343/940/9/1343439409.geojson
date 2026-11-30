@@ -26,6 +26,12 @@
     "lbl:bbox":"100.0812,17.79806,100.1212,17.83806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972521824444: \"b89a858c-8770-4454-8681-98089db68c3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8136725
+        "gn:id":8136725,
+        "ovtr:id":"b89a858c-8770-4454-8681-98089db68c3c"
     },
     "wof:country":"TH",
     "wof:geomhash":"ab1751c7d59109e5a15d103b2debc73c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343439409,
-    "wof:lastmodified":1566657652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Cham Fang",
     "wof:parent_id":890466775,
     "wof:placetype":"locality",

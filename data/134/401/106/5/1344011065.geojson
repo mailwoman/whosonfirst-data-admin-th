@@ -26,6 +26,12 @@
     "lbl:bbox":"100.48617,14.38159,100.52617,14.42159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257975246923: \"b58d060d-3fcf-45d4-9c09-9b704c6ffafb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616803
+        "gn:id":1616803,
+        "ovtr:id":"b58d060d-3fcf-45d4-9c09-9b704c6ffafb"
     },
     "wof:country":"TH",
     "wof:geomhash":"2eba84c21987483d746e669055dcb571",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344011065,
-    "wof:lastmodified":1566656793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mai Hang Kraben",
     "wof:parent_id":890465897,
     "wof:placetype":"locality",

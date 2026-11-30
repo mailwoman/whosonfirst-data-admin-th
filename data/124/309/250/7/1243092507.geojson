@@ -26,6 +26,12 @@
     "lbl:bbox":"99.0745,8.52906,99.1145,8.56906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296654118883: \"ea21d56b-c7e0-4fa7-acf9-a794f6be606c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8325802
+        "gn:id":8325802,
+        "ovtr:id":"ea21d56b-c7e0-4fa7-acf9-a794f6be606c"
     },
     "wof:country":"TH",
     "wof:geomhash":"c036f4d82ee69bdf8fd4ed5d0008ff89",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243092507,
-    "wof:lastmodified":1566663370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nikhom Ha",
     "wof:parent_id":1108731743,
     "wof:placetype":"locality",

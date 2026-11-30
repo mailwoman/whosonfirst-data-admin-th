@@ -26,6 +26,12 @@
     "lbl:bbox":"101.88569,14.91067,101.92569,14.95067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501636195897: \"a485191d-2b13-4ec5-85d7-16e483eb84d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1617762
+        "gn:id":1617762,
+        "ovtr:id":"a485191d-2b13-4ec5-85d7-16e483eb84d3"
     },
     "wof:country":"TH",
     "wof:geomhash":"ee3ff6bc7b05d040c14957605f3a410c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225995603,
-    "wof:lastmodified":1566665668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khong Yang",
     "wof:parent_id":1108731353,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.51542,15.47397,103.55542,15.51397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891151475228: \"0b9a1a6a-d977-4f17-951f-6db921ec3dc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1885025
+        "gn:id":1885025,
+        "ovtr:id":"0b9a1a6a-d977-4f17-951f-6db921ec3dc8"
     },
     "wof:country":"TH",
     "wof:geomhash":"0050abd54d47c550d78845c1ebf4140a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225812931,
-    "wof:lastmodified":1566665619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nok Ho",
     "wof:parent_id":1108731341,
     "wof:placetype":"locality",

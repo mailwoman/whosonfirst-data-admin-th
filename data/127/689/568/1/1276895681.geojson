@@ -26,6 +26,12 @@
     "lbl:bbox":"99.48314,18.83628,99.52314,18.87628",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114939471949: \"ed39125a-2639-491e-affa-d5bbead594f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8539841
+        "gn:id":8539841,
+        "ovtr:id":"ed39125a-2639-491e-affa-d5bbead594f9"
     },
     "wof:country":"TH",
     "wof:geomhash":"f8af7c3f7e864bf7a96109d9bcaa2a06",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276895681,
-    "wof:lastmodified":1566658999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mai Phatthana",
     "wof:parent_id":890465907,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:longitude":100.644533,
     "lbl:max_zoom":12.0,
     "lbl:min_zoom":5.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=85678739 name=Bangkok: \"The city is parented to one of its own fifty districts instead of the Bangkok region.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":13.881591,
     "mps:longitude":100.644533,
     "mz:hierarchy_label":1,
@@ -842,10 +848,9 @@
     "wd:population":5696409,
     "wd:wordcount":13689,
     "wof:belongsto":[
-        102191569,
         85632293,
         85678739,
-        890466393
+        102191569
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -874,7 +879,6 @@
         {
             "continent_id":102191569,
             "country_id":85632293,
-            "county_id":890466393,
             "locality_id":102025263,
             "region_id":85678739
         }
@@ -883,10 +887,10 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690868745,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Bangkok",
-    "wof:parent_id":890466393,
+    "wof:parent_id":85678739,
     "wof:placetype":"locality",
     "wof:population":5696409,
     "wof:population_rank":13,

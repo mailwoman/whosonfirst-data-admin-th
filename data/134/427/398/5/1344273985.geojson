@@ -26,6 +26,12 @@
     "lbl:bbox":"101.73381,13.89278,101.77381,13.93278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281715539174: \"61cafe3c-44c6-44f5-885a-a45c7ab89a80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8749070
+        "gn:id":8749070,
+        "ovtr:id":"61cafe3c-44c6-44f5-885a-a45c7ab89a80"
     },
     "wof:country":"TH",
     "wof:geomhash":"56e6898ea22d5304bb8a5873a5ff3e78",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344273985,
-    "wof:lastmodified":1566657436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Mai",
     "wof:parent_id":1108731305,
     "wof:placetype":"locality",

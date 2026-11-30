@@ -26,6 +26,12 @@
     "lbl:bbox":"102.95139,14.91108,102.99139,14.95108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300608956356: \"82437982-2d72-48d7-acde-e64c7d31722c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9282343
+        "gn:id":9282343,
+        "ovtr:id":"82437982-2d72-48d7-acde-e64c7d31722c"
     },
     "wof:country":"TH",
     "wof:geomhash":"a37845434e2f03260fffc54f65876df9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276711643,
-    "wof:lastmodified":1566659526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Talumpuk",
     "wof:parent_id":890466883,
     "wof:placetype":"locality",

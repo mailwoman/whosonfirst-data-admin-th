@@ -26,6 +26,12 @@
     "lbl:bbox":"102.15017,15.82919,102.19017,15.86919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493756001290: \"1113d41c-b6d4-4c4c-9584-a6c9419cad6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1603501
+        "gn:id":1603501,
+        "ovtr:id":"1113d41c-b6d4-4c4c-9584-a6c9419cad6b"
     },
     "wof:country":"TH",
     "wof:geomhash":"a9effafbd5f20c1b1077be22ec019180",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293055363,
-    "wof:lastmodified":1566658515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Bong Nuea",
     "wof:parent_id":890466029,
     "wof:placetype":"locality",

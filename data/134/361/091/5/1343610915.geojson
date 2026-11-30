@@ -26,6 +26,12 @@
     "lbl:bbox":"104.16481,14.83817,104.20481,14.87817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046666579583: \"0456534d-86d3-4d46-901c-e0e07c9c529d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7876981
+        "gn:id":7876981,
+        "ovtr:id":"0456534d-86d3-4d46-901c-e0e07c9c529d"
     },
     "wof:country":"TH",
     "wof:geomhash":"aabe2565f4feee51ea2314cf25e4afc4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343610915,
-    "wof:lastmodified":1566657095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Prapun",
     "wof:parent_id":1108731409,
     "wof:placetype":"locality",

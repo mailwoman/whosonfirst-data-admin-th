@@ -26,6 +26,12 @@
     "lbl:bbox":"103.15861,16.68853,103.19861,16.72853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907698852082: \"56df4f7d-3a74-4a18-a5bb-5f3da9fb2ab8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8652843
+        "gn:id":8652843,
+        "ovtr:id":"56df4f7d-3a74-4a18-a5bb-5f3da9fb2ab8"
     },
     "wof:country":"TH",
     "wof:geomhash":"8c81e62a541cab74ba86b2bb84be1a1d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293358805,
-    "wof:lastmodified":1566658413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Det Udom",
     "wof:parent_id":1108731291,
     "wof:placetype":"locality",

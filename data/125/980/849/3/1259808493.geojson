@@ -26,6 +26,12 @@
     "lbl:bbox":"100.13247,14.46247,100.17247,14.50247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797743115510: \"d2b4199c-0592-45e2-955c-6ce54c24b2c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613778
+        "gn:id":1613778,
+        "ovtr:id":"d2b4199c-0592-45e2-955c-6ce54c24b2c0"
     },
     "wof:country":"TH",
     "wof:geomhash":"f0c1c455a53203cd5532c98ad1655501",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259808493,
-    "wof:lastmodified":1566665004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Rang Krathum",
     "wof:parent_id":890466933,
     "wof:placetype":"locality",

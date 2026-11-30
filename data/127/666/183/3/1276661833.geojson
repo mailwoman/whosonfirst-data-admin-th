@@ -26,6 +26,12 @@
     "lbl:bbox":"99.01547,17.69639,99.05547,17.73639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031487275549: \"5a8dc5ef-8b1d-4e57-ac57-47e622258f59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8219373
+        "gn:id":8219373,
+        "ovtr:id":"5a8dc5ef-8b1d-4e57-ac57-47e622258f59"
     },
     "wof:country":"TH",
     "wof:geomhash":"cb616fb13afdeba958cf431709b911a7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276661833,
-    "wof:lastmodified":1566659271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa Kha",
     "wof:parent_id":1108802647,
     "wof:placetype":"locality",

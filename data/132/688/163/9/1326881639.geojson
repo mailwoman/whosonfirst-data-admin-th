@@ -26,6 +26,12 @@
     "lbl:bbox":"100.38097,13.83514,100.42097,13.87514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009200859180: \"cb022a24-7a0f-4939-8d98-0d33d26b2104\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6866225
+        "gn:id":6866225,
+        "ovtr:id":"cb022a24-7a0f-4939-8d98-0d33d26b2104"
     },
     "wof:country":"TH",
     "wof:geomhash":"36492a02a0f0766572e42f67cf5f9cdc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326881639,
-    "wof:lastmodified":1566655023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bang Khayi",
     "wof:parent_id":1108802589,
     "wof:placetype":"locality",

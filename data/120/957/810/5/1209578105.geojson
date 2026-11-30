@@ -26,6 +26,12 @@
     "lbl:bbox":"101.85722,17.27533,101.89722,17.31533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886468417623: \"00a7a052-6bc4-4232-b188-41a8d8222e3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616455
+        "gn:id":1616455,
+        "ovtr:id":"00a7a052-6bc4-4232-b188-41a8d8222e3f"
     },
     "wof:country":"TH",
     "wof:geomhash":"3ce985fc243ddfc238c501cdd5f37fb5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209578105,
-    "wof:lastmodified":1566660381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Dok Mai",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41775,19.77828,100.45775,19.81828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716790893528: \"9def1e78-198c-4d40-9fec-fba3b6497e24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7382285
+        "gn:id":7382285,
+        "ovtr:id":"9def1e78-198c-4d40-9fec-fba3b6497e24"
     },
     "wof:country":"TH",
     "wof:geomhash":"513d0976cd57c08e8926736005da50f2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259880549,
-    "wof:lastmodified":1566665062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Rom Pho Thong",
     "wof:parent_id":890466587,
     "wof:placetype":"locality",

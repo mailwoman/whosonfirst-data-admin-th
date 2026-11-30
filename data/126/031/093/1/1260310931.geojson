@@ -26,6 +26,12 @@
     "lbl:bbox":"98.25242,8.85489,98.29242,8.89489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742427352033: \"68942bfd-9cd2-4bf1-9dd6-0083fbe1d187\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155432
+        "gn:id":1155432,
+        "ovtr:id":"68942bfd-9cd2-4bf1-9dd6-0083fbe1d187"
     },
     "wof:country":"TH",
     "wof:geomhash":"c00d730a1f21a5e3335eec854113052f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260310931,
-    "wof:lastmodified":1566661421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pak Ko",
     "wof:parent_id":1108731961,
     "wof:placetype":"locality",

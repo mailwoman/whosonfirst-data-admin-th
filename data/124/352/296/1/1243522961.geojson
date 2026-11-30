@@ -26,6 +26,12 @@
     "lbl:bbox":"103.97832,16.68395,104.01832,16.72395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044360507940: \"a02f8b6d-782f-4873-b1e5-c294592d359b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8653482
+        "gn:id":8653482,
+        "ovtr:id":"a02f8b6d-782f-4873-b1e5-c294592d359b"
     },
     "wof:country":"TH",
     "wof:geomhash":"2aae9aaebb154eaad80d7188c87297b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243522961,
-    "wof:lastmodified":1566663483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phu Laen Chang",
     "wof:parent_id":1108731369,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.67369,16.70719,102.71369,16.74719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498774611004: \"f219880f-57e3-4e11-ae7e-7ad7e17878b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9004981
+        "gn:id":9004981,
+        "ovtr:id":"f219880f-57e3-4e11-ae7e-7ad7e17878b1"
     },
     "wof:country":"TH",
     "wof:geomhash":"33fa71b5a26f41e2b4d769b9e51abf8d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225803473,
-    "wof:lastmodified":1566665655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Sa-at",
     "wof:parent_id":890466001,
     "wof:placetype":"locality",

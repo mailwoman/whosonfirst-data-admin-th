@@ -26,6 +26,12 @@
     "lbl:bbox":"98.85864,18.62906,98.89864,18.66906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148058787916: \"149b4922-a2d3-4fe9-964e-8fd2bc4832b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155306
+        "gn:id":1155306,
+        "ovtr:id":"149b4922-a2d3-4fe9-964e-8fd2bc4832b3"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326842979,
-    "wof:lastmodified":1706240687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa Ton",
     "wof:parent_id":890467097,
     "wof:placetype":"locality",

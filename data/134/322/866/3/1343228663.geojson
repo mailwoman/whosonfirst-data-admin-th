@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24064,15.05272,102.28064,15.09272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097841827510: \"32c55482-f084-4f8f-bde6-ec55e7c8e528\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1616792
+        "gn:id":1616792,
+        "ovtr:id":"32c55482-f084-4f8f-bde6-ec55e7c8e528"
     },
     "wof:country":"TH",
     "wof:geomhash":"fe086fda77f36b1a8c59f29172035b6d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343228663,
-    "wof:lastmodified":1566657079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sadao En",
     "wof:parent_id":1108802699,
     "wof:placetype":"locality",

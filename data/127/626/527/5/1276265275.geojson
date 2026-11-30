@@ -26,6 +26,12 @@
     "lbl:bbox":"99.05453,8.52997,99.09453,8.56997",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030917044610: \"508d93f2-5b0e-483f-b972-0ff4b798cd51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8325803
+        "gn:id":8325803,
+        "ovtr:id":"508d93f2-5b0e-483f-b972-0ff4b798cd51"
     },
     "wof:country":"TH",
     "wof:geomhash":"17b1c42977eb4c506cb3a79faf2bf1ef",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276265275,
-    "wof:lastmodified":1566658983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nikhom Nueng",
     "wof:parent_id":1108731743,
     "wof:placetype":"locality",

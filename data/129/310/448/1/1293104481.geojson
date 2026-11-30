@@ -26,6 +26,12 @@
     "lbl:bbox":"100.80611,19.14269,100.84611,19.18269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245117393253: \"f550f09c-3946-4f50-8ad3-0a608a988b13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8230179
+        "gn:id":8230179,
+        "ovtr:id":"f550f09c-3946-4f50-8ad3-0a608a988b13"
     },
     "wof:country":"TH",
     "wof:geomhash":"b96f810b1fc72f1512a1ca9cd32b0e92",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293104481,
-    "wof:lastmodified":1566658711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Wong",
     "wof:parent_id":890466167,
     "wof:placetype":"locality",

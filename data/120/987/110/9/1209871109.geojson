@@ -26,6 +26,12 @@
     "lbl:bbox":"104.3245,16.29556,104.3645,16.33556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268555152834: \"dc45643e-40f5-44ff-9990-5081bf3a6be7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8683514
+        "gn:id":8683514,
+        "ovtr:id":"dc45643e-40f5-44ff-9990-5081bf3a6be7"
     },
     "wof:country":"TH",
     "wof:geomhash":"d3f9f30d28f413e96b9bdb272648a29a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209871109,
-    "wof:lastmodified":1566660694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Kho",
     "wof:parent_id":1108731637,
     "wof:placetype":"locality",

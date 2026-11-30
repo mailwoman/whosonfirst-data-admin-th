@@ -26,6 +26,12 @@
     "lbl:bbox":"99.7157,20.30394,99.7557,20.34394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966916134973: \"2edfe75a-6800-40d5-bc86-22b8c05403fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7323487
+        "gn:id":7323487,
+        "ovtr:id":"2edfe75a-6800-40d5-bc86-22b8c05403fe"
     },
     "wof:country":"TH",
     "wof:geomhash":"bf33852f993a95e874358753f5233b9d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309906943,
-    "wof:lastmodified":1566662903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Nun Phatthana",
     "wof:parent_id":1108731493,
     "wof:placetype":"locality",

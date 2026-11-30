@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33178,17.03011,102.37178,17.07011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589790090877: \"b93042e4-5cec-49c7-aae5-f0b36286ac86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8460631
+        "gn:id":8460631,
+        "ovtr:id":"b93042e4-5cec-49c7-aae5-f0b36286ac86"
     },
     "wof:country":"TH",
     "wof:geomhash":"993e8baa09031144e5518e35f24d0b17",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226367389,
-    "wof:lastmodified":1566666164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Saeng",
     "wof:parent_id":1108802677,
     "wof:placetype":"locality",

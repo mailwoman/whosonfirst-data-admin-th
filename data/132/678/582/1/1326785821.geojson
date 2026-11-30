@@ -26,6 +26,12 @@
     "lbl:bbox":"103.22901,15.56134,103.26901,15.60134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022660438953: \"3bb30c2d-df15-4195-948a-ee2d85c8190c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1602115
+        "gn:id":1602115,
+        "ovtr:id":"3bb30c2d-df15-4195-948a-ee2d85c8190c"
     },
     "wof:country":"TH",
     "wof:geomhash":"cf2c6bd57272cc6f96629d3b0ed4c5f5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326785821,
-    "wof:lastmodified":1566655750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khwao Thung",
     "wof:parent_id":1108731715,
     "wof:placetype":"locality",

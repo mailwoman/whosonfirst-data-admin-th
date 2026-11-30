@@ -26,6 +26,12 @@
     "lbl:bbox":"100.26764,15.79775,100.30764,15.83775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175260908943: \"1f34b0d7-ea19-4b44-a398-56afd8a12f9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1618184
+        "gn:id":1618184,
+        "ovtr:id":"1f34b0d7-ea19-4b44-a398-56afd8a12f9c"
     },
     "wof:country":"TH",
     "wof:geomhash":"14fa6d6db4ea4f05efb35108dbb7b818",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326601589,
-    "wof:lastmodified":1566655185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Pla Kot Nai",
     "wof:parent_id":1108731263,
     "wof:placetype":"locality",

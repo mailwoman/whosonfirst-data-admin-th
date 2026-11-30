@@ -26,6 +26,12 @@
     "lbl:bbox":"100.25283,18.31211,100.29283,18.35211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406181646230: \"07547c5c-6804-41de-a488-219c4176eea4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8395296
+        "gn:id":8395296,
+        "ovtr:id":"07547c5c-6804-41de-a488-219c4176eea4"
     },
     "wof:country":"TH",
     "wof:geomhash":"e75af4df9e9510007f735854bab6f349",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259669485,
-    "wof:lastmodified":1566664820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Yang Priao",
     "wof:parent_id":1108731817,
     "wof:placetype":"locality",

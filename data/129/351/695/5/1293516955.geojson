@@ -26,6 +26,12 @@
     "lbl:bbox":"102.89558,17.16603,102.93558,17.20603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211398995096: \"9658c77f-7806-499a-9f75-450c59e56bae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7747811
+        "gn:id":7747811,
+        "ovtr:id":"9658c77f-7806-499a-9f75-450c59e56bae"
     },
     "wof:country":"TH",
     "wof:geomhash":"cf18a91b687bc5d1fae2b54be5656b69",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293516955,
-    "wof:lastmodified":1566658442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dong Sam Sip",
     "wof:parent_id":1108731439,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.67008,17.11381,101.71008,17.15381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479227761718: \"b99ff064-3086-4d37-927c-a468e5d3b8a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8040084
+        "gn:id":8040084,
+        "ovtr:id":"b99ff064-3086-4d37-927c-a468e5d3b8a7"
     },
     "wof:country":"TH",
     "wof:geomhash":"6f7b9d88e6d3b8ca32139d29ff8b62c5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277152755,
-    "wof:lastmodified":1566659365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Don Hom",
     "wof:parent_id":1108731747,
     "wof:placetype":"locality",

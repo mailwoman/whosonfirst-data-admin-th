@@ -26,6 +26,12 @@
     "lbl:bbox":"99.92656,18.85894,99.96656,18.89894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471616051614: \"dc90d089-f26b-4a87-810a-c06d4f58b7d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1154714
+        "gn:id":1154714,
+        "ovtr:id":"dc90d089-f26b-4a87-810a-c06d4f58b7d3"
     },
     "wof:country":"TH",
     "wof:geomhash":"300891b8a1c9b24b6b5ecf4a07ca06bd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310102837,
-    "wof:lastmodified":1566662299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sop Pon",
     "wof:parent_id":890466263,
     "wof:placetype":"locality",

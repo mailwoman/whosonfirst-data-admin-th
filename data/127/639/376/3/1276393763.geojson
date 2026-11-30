@@ -26,6 +26,12 @@
     "lbl:bbox":"103.59433,15.80078,103.63433,15.84078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562803277117: \"5523da6c-60fa-43c5-bf14-756988443213\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8682226
+        "gn:id":8682226,
+        "ovtr:id":"5523da6c-60fa-43c5-bf14-756988443213"
     },
     "wof:country":"TH",
     "wof:geomhash":"08bbae2f68271bdc049f9e98f9ab9172",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276393763,
-    "wof:lastmodified":1566659775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hua Na Kham",
     "wof:parent_id":1108731239,
     "wof:placetype":"locality",

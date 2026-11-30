@@ -26,6 +26,12 @@
     "lbl:bbox":"99.97361,17.96311,100.01361,18.00311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187641214060: \"e2185c33-35a5-4ec2-93cb-cae1c1a2cdb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8380013
+        "gn:id":8380013,
+        "ovtr:id":"e2185c33-35a5-4ec2-93cb-cae1c1a2cdb2"
     },
     "wof:country":"TH",
     "wof:geomhash":"0b07a00aa28e738ccccccdb5bdb53be9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259669489,
-    "wof:lastmodified":1566664820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pak Pan",
     "wof:parent_id":890466703,
     "wof:placetype":"locality",

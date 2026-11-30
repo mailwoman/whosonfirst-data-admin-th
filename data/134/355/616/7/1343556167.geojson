@@ -26,6 +26,12 @@
     "lbl:bbox":"99.4255,18.20647,99.4655,18.24647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521538939823: \"052bb26c-5e4a-411a-bf46-a9ead505f801\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267295
+        "gn:id":8267295,
+        "ovtr:id":"052bb26c-5e4a-411a-bf46-a9ead505f801"
     },
     "wof:country":"TH",
     "wof:geomhash":"edebb40f3a2b491062dafb59d1c0a904",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343556167,
-    "wof:lastmodified":1566656687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Lo",
     "wof:parent_id":1108802669,
     "wof:placetype":"locality",

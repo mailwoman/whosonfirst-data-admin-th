@@ -26,6 +26,12 @@
     "lbl:bbox":"104.01025,15.10517,104.05025,15.14517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600398143991: \"12c25563-0b10-4d2c-9d0b-b5397460c03e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7878137
+        "gn:id":7878137,
+        "ovtr:id":"12c25563-0b10-4d2c-9d0b-b5397460c03e"
     },
     "wof:country":"TH",
     "wof:geomhash":"b96f69180fe7b272736bc7dffba279ac",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209274851,
-    "wof:lastmodified":1566660675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Lahung",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

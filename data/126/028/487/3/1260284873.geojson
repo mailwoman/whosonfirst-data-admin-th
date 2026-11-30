@@ -26,6 +26,12 @@
     "lbl:bbox":"99.99414,20.26008,100.03414,20.30008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924054998257: \"ab5ceef5-1f34-4d04-95ce-3265290dbe9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614531
+        "gn:id":1614531,
+        "ovtr:id":"ab5ceef5-1f34-4d04-95ce-3265290dbe9f"
     },
     "wof:country":"TH",
     "wof:geomhash":"c3777bca8058f29ab5bbd6a65c617ce4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260284873,
-    "wof:lastmodified":1566661536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Mo Puang",
     "wof:parent_id":890465683,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.2435,17.81058,102.2835,17.85058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203770550060: \"f83b3be8-7227-4e23-8c97-8a319f5251da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7679981
+        "gn:id":7679981,
+        "ovtr:id":"f83b3be8-7227-4e23-8c97-8a319f5251da"
     },
     "wof:country":"TH",
     "wof:geomhash":"d2e6460aba97bb02959ef7ffe0bec297",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276145485,
-    "wof:lastmodified":1566659434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khok Sa-at",
     "wof:parent_id":1108731585,
     "wof:placetype":"locality",

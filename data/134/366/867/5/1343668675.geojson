@@ -26,6 +26,12 @@
     "lbl:bbox":"99.47581,19.12312,99.51581,19.16312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853913898325: \"17ab1763-6e4f-400e-8ab9-a60018310533\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1119952
+        "gn:id":1119952,
+        "ovtr:id":"17ab1763-6e4f-400e-8ab9-a60018310533"
     },
     "wof:country":"TH",
     "wof:geomhash":"b751286691cc5f060318fc138cdd91db",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343668675,
-    "wof:lastmodified":1566657141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Chomphu",
     "wof:parent_id":1108732079,
     "wof:placetype":"locality",

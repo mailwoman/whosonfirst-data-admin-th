@@ -26,6 +26,12 @@
     "lbl:bbox":"99.39133,11.04889,99.43133,11.08889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687480320369: \"4f24e301-d0b6-4514-b196-55f63859ac8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8208493
+        "gn:id":8208493,
+        "ovtr:id":"4f24e301-d0b6-4514-b196-55f63859ac8d"
     },
     "wof:country":"TH",
     "wof:geomhash":"d00937e2d0ed5148e0d568a7ec97bde3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276145547,
-    "wof:lastmodified":1566659431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Katon",
     "wof:parent_id":890467395,
     "wof:placetype":"locality",

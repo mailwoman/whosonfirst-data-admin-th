@@ -15,6 +15,12 @@
     "lbl:longitude":101.76804,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016050318764: \"234b0ec6-0426-4bce-9e7f-36bfaa9ab60a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":17.302205,
     "mps:longitude":101.76804,
     "mz:hierarchy_label":1,
@@ -99,6 +105,7 @@
         "fct:id":"07cf944c-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":1605102,
         "gp:id":28340997,
+        "ovtr:id":"234b0ec6-0426-4bce-9e7f-36bfaa9ab60a",
         "qs_pg:id":446823,
         "wd:id":"Q477024"
     },
@@ -116,7 +123,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690868628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wang Saphung",
     "wof:parent_id":85678853,
     "wof:placetype":"locality",

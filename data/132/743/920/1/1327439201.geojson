@@ -26,6 +26,12 @@
     "lbl:bbox":"98.95358,19.33583,98.99358,19.37583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360490372164: \"72c837da-ab60-479e-ba7e-44b85be0c9d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7784369
+        "gn:id":7784369,
+        "ovtr:id":"72c837da-ab60-479e-ba7e-44b85be0c9d4"
     },
     "wof:country":"TH",
     "wof:geomhash":"ca552731f04ad243901025d2184a80ac",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327439201,
-    "wof:lastmodified":1566656116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Luk",
     "wof:parent_id":1108802591,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.77619,13.59422,100.81619,13.63422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151262788537: \"8eb243ab-c605-484c-8fee-eb5cc6230848\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7099823
+        "gn:id":7099823,
+        "ovtr:id":"8eb243ab-c605-484c-8fee-eb5cc6230848"
     },
     "wof:country":"TH",
     "wof:geomhash":"596a332e702247a2f0c143d42c295fab",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293025913,
-    "wof:lastmodified":1566658528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ko Pichit",
     "wof:parent_id":890467329,
     "wof:placetype":"locality",

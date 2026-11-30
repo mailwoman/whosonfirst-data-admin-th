@@ -26,6 +26,12 @@
     "lbl:bbox":"102.52056,15.44439,102.56056,15.48439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427673562041: \"b1e5d1e5-416b-4d8e-a988-11263c4c8d88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9108973
+        "gn:id":9108973,
+        "ovtr:id":"b1e5d1e5-416b-4d8e-a988-11263c4c8d88"
     },
     "wof:country":"TH",
     "wof:geomhash":"9954703c8797bbc6ab19a6b83e46715c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259734439,
-    "wof:lastmodified":1566664963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hua Talat",
     "wof:parent_id":1108802695,
     "wof:placetype":"locality",

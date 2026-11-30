@@ -26,6 +26,12 @@
     "lbl:bbox":"103.10458,18.06381,103.14458,18.10381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401672284351: \"c98db799-49ed-4edf-83e0-02093280aa2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1601133
+        "gn:id":1601133,
+        "ovtr:id":"c98db799-49ed-4edf-83e0-02093280aa2a"
     },
     "wof:country":"TH",
     "wof:geomhash":"85baff6409f1db161f1a120e3c970394",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326896881,
-    "wof:lastmodified":1566655062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Maihiao",
     "wof:parent_id":890465905,
     "wof:placetype":"locality",

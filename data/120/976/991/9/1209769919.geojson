@@ -26,6 +26,12 @@
     "lbl:bbox":"101.42567,15.53847,101.46567,15.57847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242863448047: \"6a39e3e9-1798-42a0-a0bd-864b402404b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8369394
+        "gn:id":8369394,
+        "ovtr:id":"6a39e3e9-1798-42a0-a0bd-864b402404b3"
     },
     "wof:country":"TH",
     "wof:geomhash":"269468e261e2989c48136cab6212813b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209769919,
-    "wof:lastmodified":1566660321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Mai Phatthana",
     "wof:parent_id":1108732015,
     "wof:placetype":"locality",

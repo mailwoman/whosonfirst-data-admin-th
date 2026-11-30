@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33942,13.77389,102.37942,13.81389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210915635510: \"a23b0f27-14ee-46ff-a918-ccb8c918db2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1604335
+        "gn:id":1604335,
+        "ovtr:id":"a23b0f27-14ee-46ff-a918-ccb8c918db2d"
     },
     "wof:country":"TH",
     "wof:geomhash":"4e261237b3d67dccf412056715cb509e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276145587,
-    "wof:lastmodified":1566659418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bu Kasang",
     "wof:parent_id":1108732073,
     "wof:placetype":"locality",

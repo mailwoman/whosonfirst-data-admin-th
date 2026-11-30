@@ -26,6 +26,12 @@
     "lbl:bbox":"99.00464,18.51431,99.04464,18.55431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640634569990: \"59658e76-234e-431b-8500-6f2cb65f031b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8218521
+        "gn:id":8218521,
+        "ovtr:id":"59658e76-234e-431b-8500-6f2cb65f031b"
     },
     "wof:country":"TH",
     "wof:geomhash":"b8483bf20e12fb9523e986607d88c4b9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209912349,
-    "wof:lastmodified":1566659978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban San Sali",
     "wof:parent_id":890466981,
     "wof:placetype":"locality",

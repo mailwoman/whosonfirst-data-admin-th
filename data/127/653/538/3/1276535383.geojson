@@ -26,6 +26,12 @@
     "lbl:bbox":"100.33858,16.87781,100.37858,16.91781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518128246588: \"fcda42b0-b27b-416a-829a-18afaeb56ca7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1619688
+        "gn:id":1619688,
+        "ovtr:id":"fcda42b0-b27b-416a-829a-18afaeb56ca7"
     },
     "wof:country":"TH",
     "wof:geomhash":"1f183170fadc1063c8229b2aa4ef6773",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276535383,
-    "wof:lastmodified":1566659819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Don Thong",
     "wof:parent_id":890466019,
     "wof:placetype":"locality",

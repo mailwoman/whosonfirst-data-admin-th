@@ -26,6 +26,12 @@
     "lbl:bbox":"102.41739,13.66089,102.45739,13.70089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528678807469: \"d2266b0b-0362-4808-85d3-926107e562a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1601404
+        "gn:id":1601404,
+        "ovtr:id":"d2266b0b-0362-4808-85d3-926107e562a0"
     },
     "wof:country":"TH",
     "wof:geomhash":"baceda7b5a1dfc4a998c60716b0ffbc6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327257007,
-    "wof:lastmodified":1566655338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mueang Phai",
     "wof:parent_id":890466787,
     "wof:placetype":"locality",

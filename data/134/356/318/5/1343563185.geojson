@@ -26,6 +26,12 @@
     "lbl:bbox":"98.90403,19.07231,98.94403,19.11231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069837942859: \"997bca13-4885-4aa6-8313-9ee0f467ecc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7784606
+        "gn:id":7784606,
+        "ovtr:id":"997bca13-4885-4aa6-8313-9ee0f467ecc5"
     },
     "wof:country":"TH",
     "wof:geomhash":"f91141bdecfe40c3326306a49a970a16",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343563185,
-    "wof:lastmodified":1566657235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Buak Mue",
     "wof:parent_id":1108802653,
     "wof:placetype":"locality",

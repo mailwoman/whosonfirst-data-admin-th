@@ -26,6 +26,12 @@
     "lbl:bbox":"102.88392,15.06408,102.92392,15.10408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143178537488: \"222fae5b-223c-49d3-b348-ebf897bee2c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612967
+        "gn:id":1612967,
+        "ovtr:id":"222fae5b-223c-49d3-b348-ebf897bee2c4"
     },
     "wof:country":"TH",
     "wof:geomhash":"ef738be8c12b844d57adcf946c21ea0f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293731159,
-    "wof:lastmodified":1566658648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Talat Pho",
     "wof:parent_id":1108731457,
     "wof:placetype":"locality",

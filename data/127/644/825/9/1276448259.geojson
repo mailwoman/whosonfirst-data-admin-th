@@ -26,6 +26,12 @@
     "lbl:bbox":"100.72592,19.23261,100.76592,19.27261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095082141187: \"301c324d-1f49-4f22-85d1-45ae9a82839c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8230583
+        "gn:id":8230583,
+        "ovtr:id":"301c324d-1f49-4f22-85d1-45ae9a82839c"
     },
     "wof:country":"TH",
     "wof:geomhash":"c51c06d7545d49837ed3fdbf55ec2a8f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276448259,
-    "wof:lastmodified":1566658934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sop Pet",
     "wof:parent_id":1108731995,
     "wof:placetype":"locality",

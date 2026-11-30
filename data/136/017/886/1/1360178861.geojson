@@ -26,6 +26,12 @@
     "lbl:bbox":"100.13947,18.19717,100.17947,18.23717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994722606771: \"8fbb5caf-991d-45ae-ac1b-1549101c09bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612685
+        "gn:id":1612685,
+        "ovtr:id":"8fbb5caf-991d-45ae-ac1b-1549101c09bf"
     },
     "wof:country":"TH",
     "wof:geomhash":"e184be591e4695fe9b859956b309ad07",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360178861,
-    "wof:lastmodified":1566662782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tha Kham",
     "wof:parent_id":890466801,
     "wof:placetype":"locality",

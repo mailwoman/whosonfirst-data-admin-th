@@ -26,6 +26,12 @@
     "lbl:bbox":"99.64144,7.94014,99.68144,7.98014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832333506640: \"ddd99ff7-462d-49f7-ada7-c1cd59ab8dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8229227
+        "gn:id":8229227,
+        "ovtr:id":"ddd99ff7-462d-49f7-ada7-c1cd59ab8dfe"
     },
     "wof:country":"TH",
     "wof:geomhash":"5b81b561e6ce5941900add63e13c172f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259406003,
-    "wof:lastmodified":1566664694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thon Rian",
     "wof:parent_id":1108731803,
     "wof:placetype":"locality",

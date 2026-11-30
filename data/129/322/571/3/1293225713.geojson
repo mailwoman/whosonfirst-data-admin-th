@@ -26,6 +26,12 @@
     "lbl:bbox":"100.11747,18.87594,100.15747,18.91594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668479184753: \"fc87df16-a20f-4fbe-9934-b5b61905d9b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8332708
+        "gn:id":8332708,
+        "ovtr:id":"fc87df16-a20f-4fbe-9934-b5b61905d9b2"
     },
     "wof:country":"TH",
     "wof:geomhash":"ff6e2aa1bd94aa7672191d336602698b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293225713,
-    "wof:lastmodified":1566658309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang Ngun",
     "wof:parent_id":1108731245,
     "wof:placetype":"locality",

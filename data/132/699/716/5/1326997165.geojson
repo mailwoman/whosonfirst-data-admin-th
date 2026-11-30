@@ -26,6 +26,12 @@
     "lbl:bbox":"102.39461,16.33628,102.43461,16.37628",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781254529099: \"1fe877d1-ab90-4af8-b919-3bb789482afa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1603815
+        "gn:id":1603815,
+        "ovtr:id":"1fe877d1-ab90-4af8-b919-3bb789482afa"
     },
     "wof:country":"TH",
     "wof:geomhash":"bbaf403a5847b65a28de1c83bc54c25b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326997165,
-    "wof:lastmodified":1566655903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Don Khing Daeng",
     "wof:parent_id":1108731157,
     "wof:placetype":"locality",

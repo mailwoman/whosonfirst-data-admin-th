@@ -26,6 +26,12 @@
     "lbl:bbox":"100.92056,6.71908,100.96056,6.75908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149768448172: \"2a603638-642b-4a48-9d1f-7d3c6ad685ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1617099
+        "gn:id":1617099,
+        "ovtr:id":"2a603638-642b-4a48-9d1f-7d3c6ad685ee"
     },
     "wof:country":"TH",
     "wof:geomhash":"3308c51a2abe0ee32467999b9312e85f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293115551,
-    "wof:lastmodified":1566658586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Lam Phlai Tai",
     "wof:parent_id":1108732017,
     "wof:placetype":"locality",

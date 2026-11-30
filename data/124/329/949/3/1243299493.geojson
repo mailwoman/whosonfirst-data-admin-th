@@ -26,6 +26,12 @@
     "lbl:bbox":"99.882,12.50431,99.922,12.54431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420715440197: \"31a3c666-d08d-47a6-9bfb-6270ec77622e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8209459
+        "gn:id":8209459,
+        "ovtr:id":"31a3c666-d08d-47a6-9bfb-6270ec77622e"
     },
     "wof:country":"TH",
     "wof:geomhash":"87b2000eeab0809e2e1a0e7add165c01",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243299493,
-    "wof:lastmodified":1566664286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Katha",
     "wof:parent_id":890466853,
     "wof:placetype":"locality",

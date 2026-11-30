@@ -26,6 +26,12 @@
     "lbl:bbox":"98.05842,19.48983,98.09842,19.52983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141899417174: \"f1317047-efb4-4731-8e42-a9f10805b400\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156444
+        "gn:id":1156444,
+        "ovtr:id":"f1317047-efb4-4731-8e42-a9f10805b400"
     },
     "wof:country":"TH",
     "wof:geomhash":"bedb8515ec845ac100f233f84e512904",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1210029983,
-    "wof:lastmodified":1566660958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Suya",
     "wof:parent_id":890466979,
     "wof:placetype":"locality",

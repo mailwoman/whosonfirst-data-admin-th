@@ -26,6 +26,12 @@
     "lbl:bbox":"105.02025,16.08397,105.06025,16.12397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484978811617: \"830b0d71-f51b-44f2-b4b4-186985bc160c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8148097
+        "gn:id":8148097,
+        "ovtr:id":"830b0d71-f51b-44f2-b4b4-186985bc160c"
     },
     "wof:country":"TH",
     "wof:geomhash":"26ff0d61ee9468958885b77603462f46",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259896735,
-    "wof:lastmodified":1566665023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bung Khiao",
     "wof:parent_id":1108731229,
     "wof:placetype":"locality",

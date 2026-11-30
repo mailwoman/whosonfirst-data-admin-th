@@ -26,6 +26,12 @@
     "lbl:bbox":"104.06972,15.76442,104.10972,15.80442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360575287347: \"bf98beee-728f-4cd7-acdb-fd235d2dac8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8682972
+        "gn:id":8682972,
+        "ovtr:id":"bf98beee-728f-4cd7-acdb-fd235d2dac8a"
     },
     "wof:country":"TH",
     "wof:geomhash":"e969af2679956df76a065d5dbdd6af63",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226410001,
-    "wof:lastmodified":1566665904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dong Sawang",
     "wof:parent_id":1108731711,
     "wof:placetype":"locality",

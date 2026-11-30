@@ -26,6 +26,12 @@
     "lbl:bbox":"99.30417,18.06483,99.34417,18.10483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734620885297: \"d06f1237-4924-42d5-ab09-de683f6ed1e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8267029
+        "gn:id":8267029,
+        "ovtr:id":"d06f1237-4924-42d5-ab09-de683f6ed1e8"
     },
     "wof:country":"TH",
     "wof:geomhash":"636da8f040077167225017107f5ef248",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276654121,
-    "wof:lastmodified":1566659806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Si Don Mun",
     "wof:parent_id":890466105,
     "wof:placetype":"locality",

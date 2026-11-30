@@ -26,6 +26,12 @@
     "lbl:bbox":"99.48286,18.08975,99.52286,18.12975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930930267304: \"0ceb5295-bb1c-48ee-b7da-144080838383\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1156208
+        "gn:id":1156208,
+        "ovtr:id":"0ceb5295-bb1c-48ee-b7da-144080838383"
     },
     "wof:country":"TH",
     "wof:geomhash":"cdf6769f9f291417e4925eb13c995d7a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293481777,
-    "wof:lastmodified":1566658105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Kwao",
     "wof:parent_id":1108802657,
     "wof:placetype":"locality",

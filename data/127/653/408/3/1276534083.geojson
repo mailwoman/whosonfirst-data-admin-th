@@ -26,6 +26,12 @@
     "lbl:bbox":"99.68186,17.98247,99.72186,18.02247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681595212815: \"752b4bb8-d79f-49f1-99d2-8c9229d51160\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8380216
+        "gn:id":8380216,
+        "ovtr:id":"752b4bb8-d79f-49f1-99d2-8c9229d51160"
     },
     "wof:country":"TH",
     "wof:geomhash":"367f5448df0475ffa2c09120e94f9b3f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276534083,
-    "wof:lastmodified":1566659817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ton Muang",
     "wof:parent_id":890466199,
     "wof:placetype":"locality",

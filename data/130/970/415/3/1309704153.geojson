@@ -26,6 +26,12 @@
     "lbl:bbox":"99.20392,18.02067,99.24392,18.06067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703513769900: \"a21e1d1c-fbce-4b26-9acb-353c3868ab92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8539828
+        "gn:id":8539828,
+        "ovtr:id":"a21e1d1c-fbce-4b26-9acb-353c3868ab92"
     },
     "wof:country":"TH",
     "wof:geomhash":"90a9a99f760de8b00b6742e2551c0291",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309704153,
-    "wof:lastmodified":1566662935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thung Tam",
     "wof:parent_id":1108731925,
     "wof:placetype":"locality",

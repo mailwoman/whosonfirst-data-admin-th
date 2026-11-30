@@ -26,6 +26,12 @@
     "lbl:bbox":"99.30119,17.98892,99.34119,18.02892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224479247906: \"1a3e3b95-65fe-4e44-817f-b6665d4b3aca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155070
+        "gn:id":1155070,
+        "ovtr:id":"1a3e3b95-65fe-4e44-817f-b6665d4b3aca"
     },
     "wof:country":"TH",
     "wof:geomhash":"08214b1459f5f0b6a5191b95f2e8cd85",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310003207,
-    "wof:lastmodified":1566662068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Hat Pu Dai",
     "wof:parent_id":890466105,
     "wof:placetype":"locality",

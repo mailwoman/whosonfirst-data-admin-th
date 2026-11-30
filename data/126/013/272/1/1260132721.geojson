@@ -26,6 +26,12 @@
     "lbl:bbox":"100.67394,14.42033,100.71394,14.46033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992708583734: \"191b53a2-1a0c-41a7-af01-2733ea56bcd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1619158
+        "gn:id":1619158,
+        "ovtr:id":"191b53a2-1a0c-41a7-af01-2733ea56bcd9"
     },
     "wof:country":"TH",
     "wof:geomhash":"f81a2da7bf515f4ed0a0dcab3e48364f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260132721,
-    "wof:lastmodified":1566661312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Han Tra",
     "wof:parent_id":1108731693,
     "wof:placetype":"locality",

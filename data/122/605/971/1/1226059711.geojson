@@ -26,6 +26,12 @@
     "lbl:bbox":"100.25308,13.62475,100.29308,13.66475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590511069635: \"427a14f1-07e8-4675-828e-b97e074df804\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7504004
+        "gn:id":7504004,
+        "ovtr:id":"427a14f1-07e8-4675-828e-b97e074df804"
     },
     "wof:country":"TH",
     "wof:geomhash":"e8a9435795b90b8a2bf45ad1e304f915",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226059711,
-    "wof:lastmodified":1566665367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tan Sot",
     "wof:parent_id":890466983,
     "wof:placetype":"locality",

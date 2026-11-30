@@ -26,6 +26,12 @@
     "lbl:bbox":"101.72916,13.84721,101.76916,13.88721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033977362661: \"cc4cb759-70a9-4e2b-96ff-1ab545e0a39a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8749354
+        "gn:id":8749354,
+        "ovtr:id":"cc4cb759-70a9-4e2b-96ff-1ab545e0a39a"
     },
     "wof:country":"TH",
     "wof:geomhash":"77fce8da90f28f627511eea5dca133b7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293217331,
-    "wof:lastmodified":1566658737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khlong Chao Raeng",
     "wof:parent_id":1108731305,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.85297,15.98875,99.89297,16.02875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069111733320: \"6ba76832-226c-404b-ade9-da77839eb842\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8343241
+        "gn:id":8343241,
+        "ovtr:id":"6ba76832-226c-404b-ade9-da77839eb842"
     },
     "wof:country":"TH",
     "wof:geomhash":"76ddf26186f6078e933c6aa4bf9049b9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260043653,
-    "wof:lastmodified":1566661611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ta Khit",
     "wof:parent_id":890466389,
     "wof:placetype":"locality",

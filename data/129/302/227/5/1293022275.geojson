@@ -26,6 +26,12 @@
     "lbl:bbox":"99.34158,17.40764,99.38158,17.44764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389067191964: \"8538412b-0dcc-4997-bb6f-65b075c113d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1155364
+        "gn:id":1155364,
+        "ovtr:id":"8538412b-0dcc-4997-bb6f-65b075c113d6"
     },
     "wof:country":"TH",
     "wof:geomhash":"64a5ed22b6b5aed2817ce4d3116aa22e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293022275,
-    "wof:lastmodified":1566658521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pang A",
     "wof:parent_id":1108802761,
     "wof:placetype":"locality",

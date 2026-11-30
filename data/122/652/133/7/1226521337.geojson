@@ -26,6 +26,12 @@
     "lbl:bbox":"100.24974,16.47472,100.28974,16.51472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940607785322: \"58149228-08f9-471f-9b4e-75ebe4627fa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1611939
+        "gn:id":1611939,
+        "ovtr:id":"58149228-08f9-471f-9b4e-75ebe4627fa4"
     },
     "wof:country":"TH",
     "wof:geomhash":"a323056827be0e19f605189bd24e372b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226521337,
-    "wof:lastmodified":1566666011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Wang Kradi Thong",
     "wof:parent_id":890466725,
     "wof:placetype":"locality",

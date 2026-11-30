@@ -26,6 +26,12 @@
     "lbl:bbox":"99.98497,16.21867,100.02497,16.25867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733571174905: \"65e7ce79-72e3-4792-8974-caceae5b38af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1601826
+        "gn:id":1601826,
+        "ovtr:id":"65e7ce79-72e3-4792-8974-caceae5b38af"
     },
     "wof:country":"TH",
     "wof:geomhash":"40c8d99f66a3d92662376cebc82e501e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343548961,
-    "wof:lastmodified":1566656591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Lahan",
     "wof:parent_id":1108731355,
     "wof:placetype":"locality",

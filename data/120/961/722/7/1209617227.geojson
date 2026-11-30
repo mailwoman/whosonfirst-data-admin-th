@@ -26,6 +26,12 @@
     "lbl:bbox":"98.64356,19.49278,98.68356,19.53278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446211018056: \"b5dbaa67-5e5e-4e08-918e-a5bb233f2199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7073770
+        "gn:id":7073770,
+        "ovtr:id":"b5dbaa67-5e5e-4e08-918e-a5bb233f2199"
     },
     "wof:country":"TH",
     "wof:geomhash":"4425458f19d5ac3abbe4a22ef9734106",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209617227,
-    "wof:lastmodified":1566660412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Ya Sai",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

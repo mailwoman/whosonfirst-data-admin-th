@@ -26,6 +26,12 @@
     "lbl:bbox":"103.77697,15.85611,103.81697,15.89611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840771281894: \"64f8aaf6-31a9-49a6-b374-0fa6cdca6e80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8683694
+        "gn:id":8683694,
+        "ovtr:id":"64f8aaf6-31a9-49a6-b374-0fa6cdca6e80"
     },
     "wof:country":"TH",
     "wof:geomhash":"27602fefd4fe8e085064e4d52cfca9d8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310060625,
-    "wof:lastmodified":1566662165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Yang Ngua",
     "wof:parent_id":1108731107,
     "wof:placetype":"locality",

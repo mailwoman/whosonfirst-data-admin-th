@@ -26,6 +26,12 @@
     "lbl:bbox":"100.39422,15.33242,100.43422,15.37242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553063664083: \"5c334ab0-1fb8-4929-9d25-e66c7f7f4ef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8344064
+        "gn:id":8344064,
+        "ovtr:id":"5c334ab0-1fb8-4929-9d25-e66c7f7f4ef8"
     },
     "wof:country":"TH",
     "wof:geomhash":"85c3a4973b0b37a03d2143d5008b90b6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310664395,
-    "wof:lastmodified":1566662416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Huai Lamyai",
     "wof:parent_id":890465881,
     "wof:placetype":"locality",

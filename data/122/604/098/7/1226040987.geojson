@@ -26,6 +26,12 @@
     "lbl:bbox":"99.03494,18.44381,99.07494,18.48381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759848949129: \"9d49bf1a-5d7b-49b1-a4fd-51b5b8f7fe4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8218324
+        "gn:id":8218324,
+        "ovtr:id":"9d49bf1a-5d7b-49b1-a4fd-51b5b8f7fe4f"
     },
     "wof:country":"TH",
     "wof:geomhash":"8da969646f171e2be656fbe64caed31b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226040987,
-    "wof:lastmodified":1566665461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa Pong",
     "wof:parent_id":890466981,
     "wof:placetype":"locality",

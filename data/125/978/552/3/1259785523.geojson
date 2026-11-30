@@ -26,6 +26,12 @@
     "lbl:bbox":"99.15156,19.49456,99.19156,19.53456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451945395043: \"7aa407e6-c164-4f73-9c73-c9b645078670\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7505823
+        "gn:id":7505823,
+        "ovtr:id":"7aa407e6-c164-4f73-9c73-c9b645078670"
     },
     "wof:country":"TH",
     "wof:geomhash":"f9ebeab53598f05cf495b471fc27cb53",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259785523,
-    "wof:lastmodified":1566664699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Pa Khi",
     "wof:parent_id":1108802725,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.66836,13.36069,101.70836,13.40069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668289706335: \"1b767147-e54d-474b-9093-04589d6244ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7854004
+        "gn:id":7854004,
+        "ovtr:id":"1b767147-e54d-474b-9093-04589d6244ca"
     },
     "wof:country":"TH",
     "wof:geomhash":"6151c4b5fb899bf38d5f6739205d259d",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209029861,
-    "wof:lastmodified":1566660601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sap Charoen",
     "wof:parent_id":85632293,
     "wof:placetype":"locality",

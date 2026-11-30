@@ -26,6 +26,12 @@
     "lbl:bbox":"102.60558,13.96181,102.64558,14.00181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962971840646: \"19cf4c1a-87d0-4bc2-892f-6df5941c8af2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8760446
+        "gn:id":8760446,
+        "ovtr:id":"19cf4c1a-87d0-4bc2-892f-6df5941c8af2"
     },
     "wof:country":"TH",
     "wof:geomhash":"8fca51d9c5db67cea8c9d73135840395",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343678727,
-    "wof:lastmodified":1566657273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Thai Samakkhi",
     "wof:parent_id":1108731959,
     "wof:placetype":"locality",

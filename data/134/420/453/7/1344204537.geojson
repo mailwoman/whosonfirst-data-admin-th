@@ -26,6 +26,12 @@
     "lbl:bbox":"103.00753,15.17456,103.04753,15.21456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279999797788: \"b86b934e-1b95-408d-be7d-cc784df25c4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9283608
+        "gn:id":9283608,
+        "ovtr:id":"b86b934e-1b95-408d-be7d-cc784df25c4d"
     },
     "wof:country":"TH",
     "wof:geomhash":"71710b3c29ce2c923c0344162fcc2e2b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344204537,
-    "wof:lastmodified":1566657406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Ya Nang",
     "wof:parent_id":1108802627,
     "wof:placetype":"locality",

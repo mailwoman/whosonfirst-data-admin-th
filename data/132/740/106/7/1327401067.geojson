@@ -26,6 +26,12 @@
     "lbl:bbox":"102.28031,16.28064,102.32031,16.32064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180219494310: \"943442da-e70e-4bc7-a412-5c427e2681ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8369825
+        "gn:id":8369825,
+        "ovtr:id":"943442da-e70e-4bc7-a412-5c427e2681ec"
     },
     "wof:country":"TH",
     "wof:geomhash":"5be6ca4b90c9b04b780eee0802812e46",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327401067,
-    "wof:lastmodified":1566655372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Kut Makhep",
     "wof:parent_id":1108731745,
     "wof:placetype":"locality",

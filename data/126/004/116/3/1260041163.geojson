@@ -26,6 +26,12 @@
     "lbl:bbox":"103.2605,15.07539,103.3005,15.11539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934868268936: \"88b3543c-1f17-4ec8-8d84-3896516d5f68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1612848
+        "gn:id":1612848,
+        "ovtr:id":"88b3543c-1f17-4ec8-8d84-3896516d5f68"
     },
     "wof:country":"TH",
     "wof:geomhash":"3f54418a2ca495b76d055e2094c06fc1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260041163,
-    "wof:lastmodified":1566661615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ta Sao",
     "wof:parent_id":890466883,
     "wof:placetype":"locality",

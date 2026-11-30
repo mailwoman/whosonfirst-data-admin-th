@@ -26,6 +26,12 @@
     "lbl:bbox":"103.26208,14.4012,103.30208,14.4412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134651005041: \"9c89870e-46c6-49c2-856a-e12e7df8f566\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1953986
+        "gn:id":1953986,
+        "ovtr:id":"9c89870e-46c6-49c2-856a-e12e7df8f566"
     },
     "wof:country":"TH",
     "wof:geomhash":"0cd59dc54a35d8f0a76dbe9aafe897e9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310251373,
-    "wof:lastmodified":1566661940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Phanom Din Mai",
     "wof:parent_id":890467235,
     "wof:placetype":"locality",

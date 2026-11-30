@@ -26,6 +26,12 @@
     "lbl:bbox":"99.77356,15.51086,99.81356,15.55086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261971937226: \"ecf3635e-1b57-49f3-a301-6704dc9ff36f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8397022
+        "gn:id":8397022,
+        "ovtr:id":"ecf3635e-1b57-49f3-a301-6704dc9ff36f"
     },
     "wof:country":"TH",
     "wof:geomhash":"e48e8b20a1d253122accbe02bc2debc6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310274677,
-    "wof:lastmodified":1566662213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Khwaen Kup",
     "wof:parent_id":1108732011,
     "wof:placetype":"locality",

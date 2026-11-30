@@ -26,6 +26,12 @@
     "lbl:bbox":"103.56328,14.60244,103.60328,14.64244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769272098687: \"11f6c2bf-dee2-4544-9ac8-a01f21461cf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8703939
+        "gn:id":8703939,
+        "ovtr:id":"11f6c2bf-dee2-4544-9ac8-a01f21461cf2"
     },
     "wof:country":"TH",
     "wof:geomhash":"463b9307182e13f3a311e1d265d3eec3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242920035,
-    "wof:lastmodified":1566663611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Tang Ko",
     "wof:parent_id":1108731783,
     "wof:placetype":"locality",

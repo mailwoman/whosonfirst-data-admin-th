@@ -26,6 +26,12 @@
     "lbl:bbox":"101.91397,16.18722,101.95397,16.22722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716914518994: \"fb3dc8a1-78a8-4151-a738-45a27c9bd9dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8372082
+        "gn:id":8372082,
+        "ovtr:id":"fb3dc8a1-78a8-4151-a738-45a27c9bd9dc"
     },
     "wof:country":"TH",
     "wof:geomhash":"99e36be504397073e35da236eea3640d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226816125,
-    "wof:lastmodified":1566665142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ham Hae",
     "wof:parent_id":890466305,
     "wof:placetype":"locality",

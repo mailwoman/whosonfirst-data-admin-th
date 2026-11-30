@@ -26,6 +26,12 @@
     "lbl:bbox":"101.73331,17.61802,101.77331,17.65802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539619760925: \"60a1ae94-aabb-4879-8132-cf54671be933\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1614618
+        "gn:id":1614618,
+        "ovtr:id":"60a1ae94-aabb-4879-8132-cf54671be933"
     },
     "wof:country":"TH",
     "wof:geomhash":"45143d6ecffa0698c533e1e0f7409783",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243229433,
-    "wof:lastmodified":1566663866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pak Mak",
     "wof:parent_id":890467393,
     "wof:placetype":"locality",

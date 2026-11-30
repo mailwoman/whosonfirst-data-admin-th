@@ -26,6 +26,12 @@
     "lbl:bbox":"102.50742,15.91578,102.54742,15.95578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396916154691: \"ab0bf127-fb8c-45e0-a8ff-e82039d2a82b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1604007
+        "gn:id":1604007,
+        "ovtr:id":"ab0bf127-fb8c-45e0-a8ff-e82039d2a82b"
     },
     "wof:country":"TH",
     "wof:geomhash":"a7dd229062621b239069e29cf718b350",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243523237,
-    "wof:lastmodified":1566663478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khon Chim",
     "wof:parent_id":1108732045,
     "wof:placetype":"locality",

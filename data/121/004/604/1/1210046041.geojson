@@ -26,6 +26,12 @@
     "lbl:bbox":"102.66078,13.99489,102.70078,14.03489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542756999185: \"28960c02-d65a-426a-ba3e-9d31fe3db897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1613859
+        "gn:id":1613859,
+        "ovtr:id":"28960c02-d65a-426a-ba3e-9d31fe3db897"
     },
     "wof:country":"TH",
     "wof:geomhash":"dffd5a123fbbc83e5cfed93d3266150a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1210046041,
-    "wof:lastmodified":1566660931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Raboet Kham",
     "wof:parent_id":1108731959,
     "wof:placetype":"locality",

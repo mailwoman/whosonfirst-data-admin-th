@@ -26,6 +26,12 @@
     "lbl:bbox":"101.54745,6.58847,101.58745,6.62847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350787431975: \"4b58ac72-991f-48ba-9cd3-f0828cf370ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7883083
+        "gn:id":7883083,
+        "ovtr:id":"4b58ac72-991f-48ba-9cd3-f0828cf370ba"
     },
     "wof:country":"TH",
     "wof:geomhash":"374e5a5cefe3ee369e4ad3b5455b59b4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293900407,
-    "wof:lastmodified":1566657947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban U Tae Bue Ra Ngae",
     "wof:parent_id":1108731301,
     "wof:placetype":"locality",

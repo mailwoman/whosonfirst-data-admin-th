@@ -26,6 +26,12 @@
     "lbl:bbox":"99.58181,17.15578,99.62181,17.19578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274949089296: \"4a0a76b0-8903-4f5d-8af2-e49d93d034f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8414762
+        "gn:id":8414762,
+        "ovtr:id":"4a0a76b0-8903-4f5d-8af2-e49d93d034f1"
     },
     "wof:country":"TH",
     "wof:geomhash":"8e4b55b449d2bb605e75f2d4928b9423",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343941725,
-    "wof:lastmodified":1566657298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khao Din Phraiwan",
     "wof:parent_id":1108731899,
     "wof:placetype":"locality",

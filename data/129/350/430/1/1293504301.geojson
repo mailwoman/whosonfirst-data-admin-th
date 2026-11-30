@@ -26,6 +26,12 @@
     "lbl:bbox":"101.90525,13.77428,101.94525,13.81428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222146237124: \"78e67380-31a1-4b9c-838f-f36f712a093f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8749103
+        "gn:id":8749103,
+        "ovtr:id":"78e67380-31a1-4b9c-838f-f36f712a093f"
     },
     "wof:country":"TH",
     "wof:geomhash":"5a4d7a47673f35f61fbd1748642e41ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293504301,
-    "wof:lastmodified":1566658358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Khao Pun",
     "wof:parent_id":1108731305,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.27531,13.91469,101.31531,13.95469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307681420547: \"afdbc044-9494-4c33-b408-32e5f7f19564\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8748138
+        "gn:id":8748138,
+        "ovtr:id":"afdbc044-9494-4c33-b408-32e5f7f19564"
     },
     "wof:country":"TH",
     "wof:geomhash":"7cb1fc0d0cf6dac459248bbcc04f0a52",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310518327,
-    "wof:lastmodified":1566662517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nikhom Phatthana",
     "wof:parent_id":890466387,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.77011,17.59083,102.81011,17.63083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000770786917: \"5b87edc2-c4a4-477a-9603-3e2975c76711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7680724
+        "gn:id":7680724,
+        "ovtr:id":"5b87edc2-c4a4-477a-9603-3e2975c76711"
     },
     "wof:country":"TH",
     "wof:geomhash":"816225201458843b3c75a36535fe7c36",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343779053,
-    "wof:lastmodified":1566656930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Nong Nokkhian",
     "wof:parent_id":1108731719,
     "wof:placetype":"locality",

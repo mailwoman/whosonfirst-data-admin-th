@@ -26,6 +26,12 @@
     "lbl:bbox":"101.40414,14.79883,101.44414,14.83883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314478406867: \"9cae3c05-039b-41ef-aac7-484489cc4db6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9104102
+        "gn:id":9104102,
+        "ovtr:id":"9cae3c05-039b-41ef-aac7-484489cc4db6"
     },
     "wof:country":"TH",
     "wof:geomhash":"fda910506b106515b2789224905b5239",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259430105,
-    "wof:lastmodified":1566665073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sap Hin Kaeo",
     "wof:parent_id":1108731671,
     "wof:placetype":"locality",

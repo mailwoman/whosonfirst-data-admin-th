@@ -26,6 +26,12 @@
     "lbl:bbox":"103.43583,16.12183,103.47583,16.16183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782695214833: \"d5d644ae-796e-4324-bd75-d3fccbad6723\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8731136
+        "gn:id":8731136,
+        "ovtr:id":"d5d644ae-796e-4324-bd75-d3fccbad6723"
     },
     "wof:country":"TH",
     "wof:geomhash":"be5e706016b39d90e58a1a42f68a1550",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293169001,
-    "wof:lastmodified":1566658601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Non Saen Suk",
     "wof:parent_id":890465665,
     "wof:placetype":"locality",

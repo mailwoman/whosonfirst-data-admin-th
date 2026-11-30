@@ -26,6 +26,12 @@
     "lbl:bbox":"99.71478,20.31389,99.75478,20.35389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823491396274: \"14f16d5f-9459-4d08-aa37-b9eff0caa977\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7323481
+        "gn:id":7323481,
+        "ovtr:id":"14f16d5f-9459-4d08-aa37-b9eff0caa977"
     },
     "wof:country":"TH",
     "wof:geomhash":"7be6bcfe8adc77697692bae1358acb54",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343865153,
-    "wof:lastmodified":1566657630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Pa Sang Na Ngoen",
     "wof:parent_id":1108731493,
     "wof:placetype":"locality",

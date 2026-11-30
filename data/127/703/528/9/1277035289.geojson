@@ -26,6 +26,12 @@
     "lbl:bbox":"103.99803,14.92522,104.03803,14.96522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729937571553: \"2862358e-6fe6-458d-9d64-a9b3d9f180ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7877063
+        "gn:id":7877063,
+        "ovtr:id":"2862358e-6fe6-458d-9d64-a9b3d9f180ed"
     },
     "wof:country":"TH",
     "wof:geomhash":"8d302e11ff5e0543c64315eccfcfffdc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277035289,
-    "wof:lastmodified":1566659399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sing Khrai",
     "wof:parent_id":1108731297,
     "wof:placetype":"locality",

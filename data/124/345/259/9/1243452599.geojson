@@ -26,6 +26,12 @@
     "lbl:bbox":"98.89,18.47814,98.93,18.51814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360684574964: \"eb8c9c91-652f-4c0e-861c-b97de9018ac7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8219121
+        "gn:id":8219121,
+        "ovtr:id":"eb8c9c91-652f-4c0e-861c-b97de9018ac7"
     },
     "wof:country":"TH",
     "wof:geomhash":"954e7c4540ef95550828bb90a24d2b95",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243452599,
-    "wof:lastmodified":1566664311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Ton Phueng",
     "wof:parent_id":890467343,
     "wof:placetype":"locality",

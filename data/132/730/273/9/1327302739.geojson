@@ -26,6 +26,12 @@
     "lbl:bbox":"102.19931,16.51892,102.23931,16.55892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729456491987: \"91ee72b9-e12f-4e31-8d05-c95bc26d26bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9001413
+        "gn:id":9001413,
+        "ovtr:id":"91ee72b9-e12f-4e31-8d05-c95bc26d26bd"
     },
     "wof:country":"TH",
     "wof:geomhash":"b8e9e9f7cec8c55caefeb5f8e65643e3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327302739,
-    "wof:lastmodified":1566654842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Na Sinuan",
     "wof:parent_id":890467315,
     "wof:placetype":"locality",

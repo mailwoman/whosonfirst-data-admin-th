@@ -26,6 +26,12 @@
     "lbl:bbox":"99.03389,17.09611,99.07389,17.13611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737558731006: \"b2709241-e67a-4942-a681-e8994295b4bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330778
+        "gn:id":1330778,
+        "ovtr:id":"b2709241-e67a-4942-a681-e8994295b4bb"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243360101,
-    "wof:lastmodified":1706240682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Mae Phayuap",
     "wof:parent_id":1108731155,
     "wof:placetype":"locality",

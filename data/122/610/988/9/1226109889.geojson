@@ -26,6 +26,12 @@
     "lbl:bbox":"103.61344,15.59211,103.65344,15.63211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331573146687: \"ab051a88-d678-465c-ba9e-2dbf7cc65115\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8680461
+        "gn:id":8680461,
+        "ovtr:id":"ab051a88-d678-465c-ba9e-2dbf7cc65115"
     },
     "wof:country":"TH",
     "wof:geomhash":"5bd3990f6340bbf0d396825d00a2bf4a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226109889,
-    "wof:lastmodified":1566665165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Trai Trueng",
     "wof:parent_id":1108731341,
     "wof:placetype":"locality",

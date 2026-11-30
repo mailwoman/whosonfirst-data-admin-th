@@ -26,6 +26,12 @@
     "lbl:bbox":"103.15551,15.08839,103.19551,15.12839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010786357535: \"56626c87-e4a0-4297-972b-e25182243819\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1604060
+        "gn:id":1604060,
+        "ovtr:id":"56626c87-e4a0-4297-972b-e25182243819"
     },
     "wof:country":"TH",
     "wof:geomhash":"f86cf7ed86a5d677b1dc1f9594ed823e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242835751,
-    "wof:lastmodified":1566664053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dan",
     "wof:parent_id":890466883,
     "wof:placetype":"locality",

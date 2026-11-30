@@ -26,6 +26,12 @@
     "lbl:bbox":"99.81369,11.99028,99.85369,12.03028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926598100057: \"44b8b2f8-9453-4dfa-9aed-58a9feeff9ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1120290
+        "gn:id":1120290,
+        "ovtr:id":"44b8b2f8-9453-4dfa-9aed-58a9feeff9ea"
     },
     "wof:country":"TH",
     "wof:geomhash":"eb3e1b19be429bb2462abf6dad019641",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310141429,
-    "wof:lastmodified":1566661894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Bo Nok",
     "wof:parent_id":890466989,
     "wof:placetype":"locality",
